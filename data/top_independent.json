@@ -1,0 +1,998 @@
+{
+  "Carlow": {
+    "top_ind_pct": 2.2,
+    "total_ind_pct": 3.6,
+    "n_independents": 2,
+    "top_of_pool": 61.0
+  },
+  "Muinebeag": {
+    "top_ind_pct": 0,
+    "total_ind_pct": 0.0,
+    "n_independents": 0,
+    "top_of_pool": 0
+  },
+  "Tullow": {
+    "top_ind_pct": 16.5,
+    "total_ind_pct": 39.3,
+    "n_independents": 5,
+    "top_of_pool": 42.0
+  },
+  "Bailieborough-Cootehill": {
+    "top_ind_pct": 5.1,
+    "total_ind_pct": 7.2,
+    "n_independents": 3,
+    "top_of_pool": 70.0
+  },
+  "Ballyjamesduff": {
+    "top_ind_pct": 0,
+    "total_ind_pct": 0.0,
+    "n_independents": 0,
+    "top_of_pool": 0
+  },
+  "Cavan-Belturbet": {
+    "top_ind_pct": 16.3,
+    "total_ind_pct": 16.9,
+    "n_independents": 2,
+    "top_of_pool": 96.0
+  },
+  "Ennis": {
+    "top_ind_pct": 3.4,
+    "total_ind_pct": 7.3,
+    "n_independents": 3,
+    "top_of_pool": 46.0
+  },
+  "Ennistymon": {
+    "top_ind_pct": 0,
+    "total_ind_pct": 0.0,
+    "n_independents": 0,
+    "top_of_pool": 0
+  },
+  "Killaloe": {
+    "top_ind_pct": 0,
+    "total_ind_pct": 0.0,
+    "n_independents": 0,
+    "top_of_pool": 0
+  },
+  "Kilrush": {
+    "top_ind_pct": 12.1,
+    "total_ind_pct": 24.1,
+    "n_independents": 2,
+    "top_of_pool": 50.0
+  },
+  "Shannon": {
+    "top_ind_pct": 8.5,
+    "total_ind_pct": 21.9,
+    "n_independents": 5,
+    "top_of_pool": 39.0
+  },
+  "Cork City North East": {
+    "top_ind_pct": 6.5,
+    "total_ind_pct": 8.2,
+    "n_independents": 3,
+    "top_of_pool": 79.0
+  },
+  "Cork City North West": {
+    "top_ind_pct": 4.4,
+    "total_ind_pct": 4.4,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Cork City South Central": {
+    "top_ind_pct": 8.2,
+    "total_ind_pct": 16.4,
+    "n_independents": 3,
+    "top_of_pool": 50.0
+  },
+  "Cork City South East": {
+    "top_ind_pct": 11.2,
+    "total_ind_pct": 14.2,
+    "n_independents": 4,
+    "top_of_pool": 78.0
+  },
+  "Cork City South West": {
+    "top_ind_pct": 2.9,
+    "total_ind_pct": 4.4,
+    "n_independents": 2,
+    "top_of_pool": 66.0
+  },
+  "Bandon-Kinsale": {
+    "top_ind_pct": 15.1,
+    "total_ind_pct": 18.0,
+    "n_independents": 2,
+    "top_of_pool": 84.0
+  },
+  "Bantry-West Cork": {
+    "top_ind_pct": 15.2,
+    "total_ind_pct": 26.1,
+    "n_independents": 2,
+    "top_of_pool": 58.0
+  },
+  "Carrigaline": {
+    "top_ind_pct": 16.1,
+    "total_ind_pct": 19.8,
+    "n_independents": 2,
+    "top_of_pool": 81.0
+  },
+  "Cobh": {
+    "top_ind_pct": 2.8,
+    "total_ind_pct": 2.8,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Fermoy": {
+    "top_ind_pct": 17.7,
+    "total_ind_pct": 28.2,
+    "n_independents": 5,
+    "top_of_pool": 63.0
+  },
+  "Kanturk": {
+    "top_ind_pct": 4.5,
+    "total_ind_pct": 4.5,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Macroom": {
+    "top_ind_pct": 8.3,
+    "total_ind_pct": 8.3,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Mallow": {
+    "top_ind_pct": 0,
+    "total_ind_pct": 0.0,
+    "n_independents": 0,
+    "top_of_pool": 0
+  },
+  "Midleton": {
+    "top_ind_pct": 18.3,
+    "total_ind_pct": 28.5,
+    "n_independents": 4,
+    "top_of_pool": 64.0
+  },
+  "Skibbereen-West Cork": {
+    "top_ind_pct": 6.9,
+    "total_ind_pct": 20.4,
+    "n_independents": 4,
+    "top_of_pool": 34.0
+  },
+  "Buncrana": {
+    "top_ind_pct": 2.8,
+    "total_ind_pct": 3.8,
+    "n_independents": 2,
+    "top_of_pool": 74.0
+  },
+  "Carndonagh": {
+    "top_ind_pct": 4.7,
+    "total_ind_pct": 4.7,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Donegal": {
+    "top_ind_pct": 9.8,
+    "total_ind_pct": 32.1,
+    "n_independents": 5,
+    "top_of_pool": 30.0
+  },
+  "Glenties": {
+    "top_ind_pct": 16.1,
+    "total_ind_pct": 42.3,
+    "n_independents": 6,
+    "top_of_pool": 38.0
+  },
+  "Letterkenny": {
+    "top_ind_pct": 8.5,
+    "total_ind_pct": 23.2,
+    "n_independents": 6,
+    "top_of_pool": 36.0
+  },
+  "Lifford-Stranorlar": {
+    "top_ind_pct": 12.4,
+    "total_ind_pct": 30.6,
+    "n_independents": 3,
+    "top_of_pool": 40.0
+  },
+  "Milford": {
+    "top_ind_pct": 21.1,
+    "total_ind_pct": 55.9,
+    "n_independents": 4,
+    "top_of_pool": 38.0
+  },
+  "Artane-Whitehall": {
+    "top_ind_pct": 7.5,
+    "total_ind_pct": 15.3,
+    "n_independents": 3,
+    "top_of_pool": 49.0
+  },
+  "Ballyfermot-Drimnagh": {
+    "top_ind_pct": 12.6,
+    "total_ind_pct": 22.9,
+    "n_independents": 4,
+    "top_of_pool": 55.0
+  },
+  "Ballymun-Finglas": {
+    "top_ind_pct": 4.1,
+    "total_ind_pct": 17.2,
+    "n_independents": 7,
+    "top_of_pool": 24.0
+  },
+  "Cabra-Glasnevin": {
+    "top_ind_pct": 10.4,
+    "total_ind_pct": 12.9,
+    "n_independents": 4,
+    "top_of_pool": 80.0
+  },
+  "Clontarf": {
+    "top_ind_pct": 12.3,
+    "total_ind_pct": 16.8,
+    "n_independents": 2,
+    "top_of_pool": 73.0
+  },
+  "Donaghmede": {
+    "top_ind_pct": 6.7,
+    "total_ind_pct": 6.7,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Kimmage-Rathmines": {
+    "top_ind_pct": 5.3,
+    "total_ind_pct": 5.6,
+    "n_independents": 2,
+    "top_of_pool": 95.0
+  },
+  "North Inner City": {
+    "top_ind_pct": 10.0,
+    "total_ind_pct": 36.5,
+    "n_independents": 7,
+    "top_of_pool": 27.0
+  },
+  "Pembroke": {
+    "top_ind_pct": 5.7,
+    "total_ind_pct": 5.7,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "South East Inner City": {
+    "top_ind_pct": 7.2,
+    "total_ind_pct": 14.6,
+    "n_independents": 5,
+    "top_of_pool": 49.0
+  },
+  "South West Inner City": {
+    "top_ind_pct": 8.2,
+    "total_ind_pct": 16.6,
+    "n_independents": 5,
+    "top_of_pool": 50.0
+  },
+  "Blackrock": {
+    "top_ind_pct": 7.4,
+    "total_ind_pct": 11.4,
+    "n_independents": 3,
+    "top_of_pool": 65.0
+  },
+  "Dun Laoghaire": {
+    "top_ind_pct": 3.8,
+    "total_ind_pct": 6.4,
+    "n_independents": 3,
+    "top_of_pool": 59.0
+  },
+  "Dundrum": {
+    "top_ind_pct": 16.1,
+    "total_ind_pct": 22.3,
+    "n_independents": 2,
+    "top_of_pool": 72.0
+  },
+  "Glencullen-Sandyford": {
+    "top_ind_pct": 32.9,
+    "total_ind_pct": 38.1,
+    "n_independents": 3,
+    "top_of_pool": 86.0
+  },
+  "Killiney-Shankill": {
+    "top_ind_pct": 9.5,
+    "total_ind_pct": 19.0,
+    "n_independents": 5,
+    "top_of_pool": 50.0
+  },
+  "Stillorgan": {
+    "top_ind_pct": 6.6,
+    "total_ind_pct": 11.1,
+    "n_independents": 2,
+    "top_of_pool": 60.0
+  },
+  "Balbriggan": {
+    "top_ind_pct": 19.5,
+    "total_ind_pct": 35.1,
+    "n_independents": 5,
+    "top_of_pool": 55.0
+  },
+  "Blanchardstown-Mulhuddart": {
+    "top_ind_pct": 6.3,
+    "total_ind_pct": 8.9,
+    "n_independents": 2,
+    "top_of_pool": 71.0
+  },
+  "Castleknock": {
+    "top_ind_pct": 0,
+    "total_ind_pct": 0.0,
+    "n_independents": 0,
+    "top_of_pool": 0
+  },
+  "Howth-Malahide": {
+    "top_ind_pct": 8.1,
+    "total_ind_pct": 15.3,
+    "n_independents": 5,
+    "top_of_pool": 53.0
+  },
+  "Ongar": {
+    "top_ind_pct": 24.1,
+    "total_ind_pct": 24.1,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Rush-Lusk": {
+    "top_ind_pct": 11.4,
+    "total_ind_pct": 14.5,
+    "n_independents": 3,
+    "top_of_pool": 79.0
+  },
+  "Swords": {
+    "top_ind_pct": 10.4,
+    "total_ind_pct": 20.2,
+    "n_independents": 3,
+    "top_of_pool": 52.0
+  },
+  "Galway City Central": {
+    "top_ind_pct": 19.5,
+    "total_ind_pct": 22.6,
+    "n_independents": 4,
+    "top_of_pool": 86.0
+  },
+  "Galway City East": {
+    "top_ind_pct": 12.6,
+    "total_ind_pct": 30.2,
+    "n_independents": 6,
+    "top_of_pool": 42.0
+  },
+  "Galway City West": {
+    "top_ind_pct": 16.2,
+    "total_ind_pct": 29.3,
+    "n_independents": 5,
+    "top_of_pool": 55.0
+  },
+  "Athenry-Oranmore": {
+    "top_ind_pct": 13.4,
+    "total_ind_pct": 24.8,
+    "n_independents": 2,
+    "top_of_pool": 54.0
+  },
+  "Ballinasloe": {
+    "top_ind_pct": 16.5,
+    "total_ind_pct": 16.5,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Conamara North": {
+    "top_ind_pct": 22.1,
+    "total_ind_pct": 34.3,
+    "n_independents": 3,
+    "top_of_pool": 64.0
+  },
+  "Conamara South": {
+    "top_ind_pct": 4.4,
+    "total_ind_pct": 13.6,
+    "n_independents": 5,
+    "top_of_pool": 33.0
+  },
+  "Gort-Kinvara": {
+    "top_ind_pct": 17.7,
+    "total_ind_pct": 17.7,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Loughrea": {
+    "top_ind_pct": 0,
+    "total_ind_pct": 0.0,
+    "n_independents": 0,
+    "top_of_pool": 0
+  },
+  "Tuam": {
+    "top_ind_pct": 6.8,
+    "total_ind_pct": 7.4,
+    "n_independents": 2,
+    "top_of_pool": 92.0
+  },
+  "Castleisland": {
+    "top_ind_pct": 29.9,
+    "total_ind_pct": 58.7,
+    "n_independents": 3,
+    "top_of_pool": 51.0
+  },
+  "Corca Dhuibhne": {
+    "top_ind_pct": 0,
+    "total_ind_pct": 0.0,
+    "n_independents": 0,
+    "top_of_pool": 0
+  },
+  "Kenmare": {
+    "top_ind_pct": 23.0,
+    "total_ind_pct": 39.9,
+    "n_independents": 5,
+    "top_of_pool": 58.0
+  },
+  "Killarney": {
+    "top_ind_pct": 23.7,
+    "total_ind_pct": 60.8,
+    "n_independents": 9,
+    "top_of_pool": 39.0
+  },
+  "Listowel": {
+    "top_ind_pct": 15.2,
+    "total_ind_pct": 18.0,
+    "n_independents": 2,
+    "top_of_pool": 84.0
+  },
+  "Tralee": {
+    "top_ind_pct": 7.8,
+    "total_ind_pct": 13.8,
+    "n_independents": 3,
+    "top_of_pool": 57.0
+  },
+  "Athy": {
+    "top_ind_pct": 0.5,
+    "total_ind_pct": 0.5,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Celbridge": {
+    "top_ind_pct": 6.0,
+    "total_ind_pct": 6.0,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Clane": {
+    "top_ind_pct": 1.8,
+    "total_ind_pct": 5.1,
+    "n_independents": 3,
+    "top_of_pool": 36.0
+  },
+  "Kildare": {
+    "top_ind_pct": 5.7,
+    "total_ind_pct": 8.2,
+    "n_independents": 3,
+    "top_of_pool": 69.0
+  },
+  "Leixlip": {
+    "top_ind_pct": 0,
+    "total_ind_pct": 0.0,
+    "n_independents": 0,
+    "top_of_pool": 0
+  },
+  "Maynooth": {
+    "top_ind_pct": 0,
+    "total_ind_pct": 0.0,
+    "n_independents": 0,
+    "top_of_pool": 0
+  },
+  "Naas": {
+    "top_ind_pct": 9.2,
+    "total_ind_pct": 10.8,
+    "n_independents": 2,
+    "top_of_pool": 86.0
+  },
+  "Newbridge": {
+    "top_ind_pct": 4.7,
+    "total_ind_pct": 14.4,
+    "n_independents": 4,
+    "top_of_pool": 33.0
+  },
+  "Callan-Thomastown": {
+    "top_ind_pct": 0,
+    "total_ind_pct": 0.0,
+    "n_independents": 0,
+    "top_of_pool": 0
+  },
+  "Castlecomer": {
+    "top_ind_pct": 10.9,
+    "total_ind_pct": 10.9,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Kilkenny": {
+    "top_ind_pct": 11.6,
+    "total_ind_pct": 17.9,
+    "n_independents": 6,
+    "top_of_pool": 65.0
+  },
+  "Piltown": {
+    "top_ind_pct": 0,
+    "total_ind_pct": 0.0,
+    "n_independents": 0,
+    "top_of_pool": 0
+  },
+  "Borris-in-Ossory-Mountmellick": {
+    "top_ind_pct": 0.1,
+    "total_ind_pct": 0.3,
+    "n_independents": 3,
+    "top_of_pool": 49.0
+  },
+  "Graiguecullen-Portarlington": {
+    "top_ind_pct": 12.2,
+    "total_ind_pct": 22.5,
+    "n_independents": 2,
+    "top_of_pool": 54.0
+  },
+  "Portlaoise": {
+    "top_ind_pct": 9.4,
+    "total_ind_pct": 23.4,
+    "n_independents": 7,
+    "top_of_pool": 40.0
+  },
+  "Ballinamore": {
+    "top_ind_pct": 6.5,
+    "total_ind_pct": 7.4,
+    "n_independents": 2,
+    "top_of_pool": 89.0
+  },
+  "Carrick-on-Shannon": {
+    "top_ind_pct": 13.3,
+    "total_ind_pct": 30.3,
+    "n_independents": 3,
+    "top_of_pool": 44.0
+  },
+  "Manorhamilton": {
+    "top_ind_pct": 21.0,
+    "total_ind_pct": 41.2,
+    "n_independents": 4,
+    "top_of_pool": 51.0
+  },
+  "Adare-Rathkeale": {
+    "top_ind_pct": 9.5,
+    "total_ind_pct": 9.8,
+    "n_independents": 2,
+    "top_of_pool": 97.0
+  },
+  "Cappamore-Kilmallock": {
+    "top_ind_pct": 16.3,
+    "total_ind_pct": 31.7,
+    "n_independents": 3,
+    "top_of_pool": 51.0
+  },
+  "Limerick City East": {
+    "top_ind_pct": 3.3,
+    "total_ind_pct": 4.6,
+    "n_independents": 3,
+    "top_of_pool": 73.0
+  },
+  "Limerick City North": {
+    "top_ind_pct": 12.2,
+    "total_ind_pct": 26.1,
+    "n_independents": 4,
+    "top_of_pool": 47.0
+  },
+  "Limerick City West": {
+    "top_ind_pct": 6.4,
+    "total_ind_pct": 15.0,
+    "n_independents": 7,
+    "top_of_pool": 43.0
+  },
+  "Newcastle West": {
+    "top_ind_pct": 17.1,
+    "total_ind_pct": 17.1,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Ballymahon": {
+    "top_ind_pct": 9.1,
+    "total_ind_pct": 24.3,
+    "n_independents": 4,
+    "top_of_pool": 37.0
+  },
+  "Granard": {
+    "top_ind_pct": 19.9,
+    "total_ind_pct": 19.9,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Longford": {
+    "top_ind_pct": 3.3,
+    "total_ind_pct": 10.3,
+    "n_independents": 7,
+    "top_of_pool": 32.0
+  },
+  "Ardee": {
+    "top_ind_pct": 10.6,
+    "total_ind_pct": 31.0,
+    "n_independents": 6,
+    "top_of_pool": 34.0
+  },
+  "Drogheda Rural": {
+    "top_ind_pct": 13.4,
+    "total_ind_pct": 21.1,
+    "n_independents": 3,
+    "top_of_pool": 64.0
+  },
+  "Drogheda Urban": {
+    "top_ind_pct": 11.8,
+    "total_ind_pct": 28.3,
+    "n_independents": 6,
+    "top_of_pool": 42.0
+  },
+  "Dundalk South": {
+    "top_ind_pct": 17.8,
+    "total_ind_pct": 23.5,
+    "n_independents": 3,
+    "top_of_pool": 76.0
+  },
+  "Dundalk-Carlingford": {
+    "top_ind_pct": 6.7,
+    "total_ind_pct": 6.7,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Ballina": {
+    "top_ind_pct": 18.7,
+    "total_ind_pct": 36.3,
+    "n_independents": 7,
+    "top_of_pool": 52.0
+  },
+  "Belmullet": {
+    "top_ind_pct": 4.5,
+    "total_ind_pct": 5.2,
+    "n_independents": 2,
+    "top_of_pool": 87.0
+  },
+  "Castlebar": {
+    "top_ind_pct": 16.0,
+    "total_ind_pct": 31.9,
+    "n_independents": 6,
+    "top_of_pool": 50.0
+  },
+  "Claremorris": {
+    "top_ind_pct": 20.0,
+    "total_ind_pct": 35.0,
+    "n_independents": 4,
+    "top_of_pool": 57.0
+  },
+  "Swinford": {
+    "top_ind_pct": 1.1,
+    "total_ind_pct": 1.1,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Westport": {
+    "top_ind_pct": 14.5,
+    "total_ind_pct": 27.6,
+    "n_independents": 2,
+    "top_of_pool": 53.0
+  },
+  "Ashbourne": {
+    "top_ind_pct": 14.1,
+    "total_ind_pct": 18.0,
+    "n_independents": 5,
+    "top_of_pool": 78.0
+  },
+  "Kells": {
+    "top_ind_pct": 8.2,
+    "total_ind_pct": 11.9,
+    "n_independents": 2,
+    "top_of_pool": 69.0
+  },
+  "Laytown-Bettystown": {
+    "top_ind_pct": 11.4,
+    "total_ind_pct": 19.5,
+    "n_independents": 4,
+    "top_of_pool": 59.0
+  },
+  "Navan": {
+    "top_ind_pct": 9.7,
+    "total_ind_pct": 17.3,
+    "n_independents": 3,
+    "top_of_pool": 56.0
+  },
+  "Ratoath": {
+    "top_ind_pct": 23.8,
+    "total_ind_pct": 43.6,
+    "n_independents": 4,
+    "top_of_pool": 55.0
+  },
+  "Trim": {
+    "top_ind_pct": 33.5,
+    "total_ind_pct": 37.5,
+    "n_independents": 2,
+    "top_of_pool": 89.0
+  },
+  "Ballybay-Clones": {
+    "top_ind_pct": 0,
+    "total_ind_pct": 0.0,
+    "n_independents": 0,
+    "top_of_pool": 0
+  },
+  "Carrickmacross-Castleblayney": {
+    "top_ind_pct": 5.4,
+    "total_ind_pct": 5.4,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Monaghan": {
+    "top_ind_pct": 11.0,
+    "total_ind_pct": 20.5,
+    "n_independents": 6,
+    "top_of_pool": 53.0
+  },
+  "Birr": {
+    "top_ind_pct": 15.2,
+    "total_ind_pct": 31.2,
+    "n_independents": 6,
+    "top_of_pool": 49.0
+  },
+  "Edenderry": {
+    "top_ind_pct": 0,
+    "total_ind_pct": 0.0,
+    "n_independents": 0,
+    "top_of_pool": 0
+  },
+  "Tullamore": {
+    "top_ind_pct": 11.5,
+    "total_ind_pct": 19.5,
+    "n_independents": 3,
+    "top_of_pool": 59.0
+  },
+  "Athlone": {
+    "top_ind_pct": 39.6,
+    "total_ind_pct": 43.0,
+    "n_independents": 2,
+    "top_of_pool": 92.0
+  },
+  "Boyle": {
+    "top_ind_pct": 13.7,
+    "total_ind_pct": 39.8,
+    "n_independents": 6,
+    "top_of_pool": 34.0
+  },
+  "Roscommon": {
+    "top_ind_pct": 13.3,
+    "total_ind_pct": 13.3,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Ballymote-Tubbercurry": {
+    "top_ind_pct": 11.0,
+    "total_ind_pct": 20.4,
+    "n_independents": 2,
+    "top_of_pool": 54.0
+  },
+  "Sligo-Drumcliff": {
+    "top_ind_pct": 15.1,
+    "total_ind_pct": 19.6,
+    "n_independents": 2,
+    "top_of_pool": 77.0
+  },
+  "Sligo-Strandhill": {
+    "top_ind_pct": 4.9,
+    "total_ind_pct": 6.8,
+    "n_independents": 3,
+    "top_of_pool": 72.0
+  },
+  "Clondalkin": {
+    "top_ind_pct": 15.5,
+    "total_ind_pct": 20.9,
+    "n_independents": 5,
+    "top_of_pool": 74.0
+  },
+  "Firhouse-Bohernabreena": {
+    "top_ind_pct": 23.4,
+    "total_ind_pct": 25.1,
+    "n_independents": 2,
+    "top_of_pool": 93.0
+  },
+  "Lucan": {
+    "top_ind_pct": 23.1,
+    "total_ind_pct": 41.9,
+    "n_independents": 5,
+    "top_of_pool": 55.0
+  },
+  "Palmerstown-Fonthill": {
+    "top_ind_pct": 13.8,
+    "total_ind_pct": 25.2,
+    "n_independents": 4,
+    "top_of_pool": 55.0
+  },
+  "Rathfarnham-Templeogue": {
+    "top_ind_pct": 14.9,
+    "total_ind_pct": 15.3,
+    "n_independents": 2,
+    "top_of_pool": 98.0
+  },
+  "Tallaght Central": {
+    "top_ind_pct": 15.3,
+    "total_ind_pct": 30.8,
+    "n_independents": 5,
+    "top_of_pool": 50.0
+  },
+  "Tallaght South": {
+    "top_ind_pct": 21.8,
+    "total_ind_pct": 32.0,
+    "n_independents": 3,
+    "top_of_pool": 68.0
+  },
+  "Cahir": {
+    "top_ind_pct": 28.9,
+    "total_ind_pct": 62.0,
+    "n_independents": 5,
+    "top_of_pool": 47.0
+  },
+  "Carrick-on-Suir": {
+    "top_ind_pct": 11.4,
+    "total_ind_pct": 11.4,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Cashel-Tipperary": {
+    "top_ind_pct": 13.3,
+    "total_ind_pct": 27.9,
+    "n_independents": 4,
+    "top_of_pool": 48.0
+  },
+  "Clonmel": {
+    "top_ind_pct": 7.7,
+    "total_ind_pct": 17.4,
+    "n_independents": 3,
+    "top_of_pool": 44.0
+  },
+  "Nenagh": {
+    "top_ind_pct": 21.4,
+    "total_ind_pct": 52.5,
+    "n_independents": 3,
+    "top_of_pool": 41.0
+  },
+  "Newport": {
+    "top_ind_pct": 20.5,
+    "total_ind_pct": 22.1,
+    "n_independents": 2,
+    "top_of_pool": 93.0
+  },
+  "Roscrea-Templemore": {
+    "top_ind_pct": 26.8,
+    "total_ind_pct": 43.8,
+    "n_independents": 2,
+    "top_of_pool": 61.0
+  },
+  "Thurles": {
+    "top_ind_pct": 26.1,
+    "total_ind_pct": 49.6,
+    "n_independents": 2,
+    "top_of_pool": 53.0
+  },
+  "Dungarvan": {
+    "top_ind_pct": 6.8,
+    "total_ind_pct": 20.4,
+    "n_independents": 7,
+    "top_of_pool": 34.0
+  },
+  "Lismore": {
+    "top_ind_pct": 15.2,
+    "total_ind_pct": 17.6,
+    "n_independents": 2,
+    "top_of_pool": 86.0
+  },
+  "Portlaw-Kilmacthomas": {
+    "top_ind_pct": 11.5,
+    "total_ind_pct": 17.6,
+    "n_independents": 2,
+    "top_of_pool": 65.0
+  },
+  "Tramore-Waterford City West": {
+    "top_ind_pct": 13.0,
+    "total_ind_pct": 35.6,
+    "n_independents": 4,
+    "top_of_pool": 36.0
+  },
+  "Waterford City East": {
+    "top_ind_pct": 15.4,
+    "total_ind_pct": 36.5,
+    "n_independents": 3,
+    "top_of_pool": 42.0
+  },
+  "Waterford City South": {
+    "top_ind_pct": 17.4,
+    "total_ind_pct": 25.7,
+    "n_independents": 4,
+    "top_of_pool": 68.0
+  },
+  "Kinnegad": {
+    "top_ind_pct": 4.4,
+    "total_ind_pct": 4.4,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Moate": {
+    "top_ind_pct": 11.2,
+    "total_ind_pct": 11.2,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Mullingar": {
+    "top_ind_pct": 18.3,
+    "total_ind_pct": 20.2,
+    "n_independents": 2,
+    "top_of_pool": 90.0
+  },
+  "Enniscorthy": {
+    "top_ind_pct": 10.3,
+    "total_ind_pct": 23.1,
+    "n_independents": 3,
+    "top_of_pool": 45.0
+  },
+  "Gorey": {
+    "top_ind_pct": 3.9,
+    "total_ind_pct": 3.9,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Kilmuckridge": {
+    "top_ind_pct": 23.0,
+    "total_ind_pct": 23.0,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "New Ross": {
+    "top_ind_pct": 8.3,
+    "total_ind_pct": 18.4,
+    "n_independents": 5,
+    "top_of_pool": 45.0
+  },
+  "Rosslare": {
+    "top_ind_pct": 19.0,
+    "total_ind_pct": 19.0,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Wexford": {
+    "top_ind_pct": 11.8,
+    "total_ind_pct": 11.8,
+    "n_independents": 1,
+    "top_of_pool": 100.0
+  },
+  "Arklow": {
+    "top_ind_pct": 19.7,
+    "total_ind_pct": 25.9,
+    "n_independents": 3,
+    "top_of_pool": 76.0
+  },
+  "Baltinglass": {
+    "top_ind_pct": 18.0,
+    "total_ind_pct": 25.0,
+    "n_independents": 3,
+    "top_of_pool": 72.0
+  },
+  "Bray East": {
+    "top_ind_pct": 9.5,
+    "total_ind_pct": 10.0,
+    "n_independents": 2,
+    "top_of_pool": 95.0
+  },
+  "Bray West": {
+    "top_ind_pct": 34.4,
+    "total_ind_pct": 46.8,
+    "n_independents": 4,
+    "top_of_pool": 73.0
+  },
+  "Greystones": {
+    "top_ind_pct": 18.1,
+    "total_ind_pct": 42.7,
+    "n_independents": 4,
+    "top_of_pool": 42.0
+  },
+  "Wicklow": {
+    "top_ind_pct": 17.2,
+    "total_ind_pct": 28.6,
+    "n_independents": 3,
+    "top_of_pool": 60.0
+  },
+  "Ennistimon": {
+    "top_ind_pct": 0,
+    "total_ind_pct": 0.0,
+    "n_independents": 0,
+    "top_of_pool": 0
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "source": "2024 Irish General Election - 34th Dáil",
+  "constituencies": {
+    "Carlow-Kilkenny": [
+      {"name": "John McGuinness", "party": "FF", "base": "Kilkenny"},
+      {"name": "Jennifer Murnane O'Connor", "party": "FF", "base": "Carlow"},
+      {"name": "Peter Chap Cleere", "party": "FF", "base": "Callan"},
+      {"name": "Catherine Callaghan", "party": "FG", "base": "Carlow"},
+      {"name": "Natasha Newsome Drennan", "party": "SF", "base": "Kilkenny"}
+    ],
+    "Cavan-Monaghan": [
+      {"name": "Matt Carthy", "party": "SF", "base": "Carrickmacross"},
+      {"name": "Cathy Bennett", "party": "SF", "base": "Monaghan"},
+      {"name": "Niamh Smyth", "party": "FF", "base": "Bailieborough"},
+      {"name": "Brendan Smith", "party": "FF", "base": "Cavan"},
+      {"name": "David Maxwell", "party": "FG", "base": "Monaghan"}
+    ],
+    "Clare": [
+      {"name": "Timmy Dooley", "party": "FF", "base": "Ennis"},
+      {"name": "Cathal Crowe", "party": "FF", "base": "Shannon"},
+      {"name": "Joe Cooney", "party": "FG", "base": "Clare"},
+      {"name": "Donna McGettigan", "party": "SF", "base": "Clare"}
+    ],
+    "Cork East": [
+      {"name": "James O'Connor", "party": "FF", "base": "Midleton"},
+      {"name": "Noel McCarthy", "party": "FG", "base": "Midleton"},
+      {"name": "Pat Buckley", "party": "SF", "base": "Cork East"},
+      {"name": "Liam Quaide", "party": "SD", "base": "Cork East"}
+    ],
+    "Cork North-Central": [
+      {"name": "Thomas Gould", "party": "SF", "base": "Cork North side"},
+      {"name": "Pádraig O'Sullivan", "party": "FF", "base": "Cork North side"},
+      {"name": "Colm Burke", "party": "FG", "base": "Cork city"},
+      {"name": "Ken O'Flynn", "party": "II", "base": "Cork North East"},
+      {"name": "Eoghan Kenny", "party": "LAB", "base": "Cork"}
+    ],
+    "Cork North-West": [
+      {"name": "Aindrias Moynihan", "party": "FF", "base": "Macroom"},
+      {"name": "Michael Moynihan", "party": "FF", "base": "Kiskeam"},
+      {"name": "John Paul O'Shea", "party": "FG", "base": "Kanturk"}
+    ],
+    "Cork South-Central": [
+      {"name": "Micheál Martin", "party": "FF", "base": "Ballinlough"},
+      {"name": "Séamus McGrath", "party": "FF", "base": "Carrigaline"},
+      {"name": "Donnchadh Ó Laoghaire", "party": "SF", "base": "Togher"},
+      {"name": "Jerry Buttimer", "party": "FG", "base": "Bishopstown"},
+      {"name": "Pádraig Rice", "party": "SD", "base": "Cork South Central"}
+    ],
+    "Cork South-West": [
+      {"name": "Michael Collins", "party": "II", "base": "Schull"},
+      {"name": "Holly Cairns", "party": "SD", "base": "Skibbereen"},
+      {"name": "Christopher O'Sullivan", "party": "FF", "base": "Clonakilty"}
+    ],
+    "Donegal": [
+      {"name": "Pearse Doherty", "party": "SF", "base": "Gaoth Dobhair"},
+      {"name": "Pádraig Mac Lochlainn", "party": "SF", "base": "Buncrana"},
+      {"name": "Charlie McConalogue", "party": "FF", "base": "Carndonagh"},
+      {"name": "Pat the Cope Gallagher", "party": "FF", "base": "Dungloe"},
+      {"name": "Charles Ward", "party": "100R", "base": "Donegal"}
+    ],
+    "Dublin Bay North": [
+      {"name": "Cian O'Callaghan", "party": "SD", "base": "Howth"},
+      {"name": "Denise Mitchell", "party": "SF", "base": "Coolock"},
+      {"name": "Naoise Ó Muirí", "party": "FG", "base": "Clontarf"},
+      {"name": "Barry Heneghan", "party": "IND", "base": "Dublin Bay North"},
+      {"name": "Tom Brabazon", "party": "FF", "base": "Donaghmede"}
+    ],
+    "Dublin Bay South": [
+      {"name": "Ivana Bacik", "party": "LAB", "base": "Ranelagh"},
+      {"name": "James Geoghegan", "party": "FG", "base": "Rathmines"},
+      {"name": "Jim O'Callaghan", "party": "FF", "base": "Ballsbridge"},
+      {"name": "Eoin Hayes", "party": "SD", "base": "Dublin Bay South"}
+    ],
+    "Dublin Central": [
+      {"name": "Mary Lou McDonald", "party": "SF", "base": "Cabra"},
+      {"name": "Gary Gannon", "party": "SD", "base": "East Wall"},
+      {"name": "Paschal Donohoe", "party": "FG", "base": "Phibsborough"},
+      {"name": "Marie Sherlock", "party": "LAB", "base": "Drumcondra"}
+    ],
+    "Dublin Fingal East": [
+      {"name": "Darragh O'Brien", "party": "FF", "base": "Malahide"},
+      {"name": "Ann Graves", "party": "SF", "base": "Swords"},
+      {"name": "Duncan Smith", "party": "LAB", "base": "Swords"}
+    ],
+    "Dublin Fingal West": [
+      {"name": "Louise O'Reilly", "party": "SF", "base": "Skerries"},
+      {"name": "Grace Boland", "party": "FG", "base": "Dublin Fingal West"},
+      {"name": "Robert O'Donoghue", "party": "LAB", "base": "Rush"}
+    ],
+    "Dublin Mid-West": [
+      {"name": "Eoin Ó Broin", "party": "SF", "base": "Clondalkin"},
+      {"name": "Mark Ward", "party": "SF", "base": "Clondalkin"},
+      {"name": "Emer Higgins", "party": "FG", "base": "Lucan"},
+      {"name": "Shane Moynihan", "party": "FF", "base": "Lucan"},
+      {"name": "Paul Gogarty", "party": "IND", "base": "Lucan"}
+    ],
+    "Dublin North-West": [
+      {"name": "Rory Hearne", "party": "SD", "base": "Dublin NW"},
+      {"name": "Paul McAuliffe", "party": "FF", "base": "Glasnevin"},
+      {"name": "Dessie Ellis", "party": "SF", "base": "Finglas"}
+    ],
+    "Dublin Rathdown": [
+      {"name": "Neale Richmond", "party": "FG", "base": "Ballinteer"},
+      {"name": "Maeve O'Connell", "party": "FG", "base": "Rathdown"},
+      {"name": "Shay Brennan", "party": "FF", "base": "Rathdown"},
+      {"name": "Sinéad Gibney", "party": "SD", "base": "Rathdown"}
+    ],
+    "Dublin South-Central": [
+      {"name": "Aengus Ó Snodaigh", "party": "SF", "base": "Ballyfermot"},
+      {"name": "Catherine Ardagh", "party": "FF", "base": "Crumlin"},
+      {"name": "Jen Cummins", "party": "SD", "base": "Dublin SC"},
+      {"name": "Máire Devine", "party": "SF", "base": "Liberties"}
+    ],
+    "Dublin South-West": [
+      {"name": "Seán Crowe", "party": "SF", "base": "Tallaght"},
+      {"name": "Colm Brophy", "party": "FG", "base": "Rathfarnham"},
+      {"name": "John Lahart", "party": "FF", "base": "Templeogue"},
+      {"name": "Ciarán Ahern", "party": "LAB", "base": "Dublin SW"},
+      {"name": "Paul Murphy", "party": "PBP", "base": "Dublin SW"}
+    ],
+    "Dublin West": [
+      {"name": "Jack Chambers", "party": "FF", "base": "Castleknock"},
+      {"name": "Paul Donnelly", "party": "SF", "base": "Mulhuddart"},
+      {"name": "Emer Currie", "party": "FG", "base": "Castleknock"},
+      {"name": "Ruth Coppinger", "party": "PBP", "base": "Dublin West"},
+      {"name": "Roderic O'Gorman", "party": "GP", "base": "Dublin West"}
+    ],
+    "Dún Laoghaire": [
+      {"name": "Jennifer Carroll MacNeill", "party": "FG", "base": "Killiney"},
+      {"name": "Richard Boyd Barrett", "party": "PBP", "base": "Dun Laoghaire"},
+      {"name": "Cormac Devlin", "party": "FF", "base": "Dun Laoghaire"},
+      {"name": "Barry Ward", "party": "FG", "base": "Dun Laoghaire"}
+    ],
+    "Galway East": [
+      {"name": "Albert Dolan", "party": "FF", "base": "Athenry"},
+      {"name": "Seán Canney", "party": "IND", "base": "Ballinasloe"},
+      {"name": "Louis O'Hara", "party": "SF", "base": "Galway East"},
+      {"name": "Pete Roche", "party": "FG", "base": "Tuam"}
+    ],
+    "Galway West": [
+      {"name": "Mairéad Farrell", "party": "SF", "base": "Galway city"},
+      {"name": "Catherine Connolly", "party": "IND", "base": "Galway city"},
+      {"name": "John Connolly", "party": "FF", "base": "Galway city"},
+      {"name": "Hildegarde Naughton", "party": "FG", "base": "Galway city"},
+      {"name": "Noel Grealish", "party": "IND", "base": "Galway city"}
+    ],
+    "Kerry": [
+      {"name": "Michael Healy-Rae", "party": "IND", "base": "Kilgarvan"},
+      {"name": "Danny Healy-Rae", "party": "IND", "base": "Kilgarvan"},
+      {"name": "Pa Daly", "party": "SF", "base": "Tralee"},
+      {"name": "Norma Foley", "party": "FF", "base": "Tralee"},
+      {"name": "Michael Cahill", "party": "FF", "base": "Killorglin"}
+    ],
+    "Kildare North": [
+      {"name": "James Lawless", "party": "FF", "base": "Sallins"},
+      {"name": "Aidan Farrelly", "party": "SD", "base": "Leixlip"},
+      {"name": "Réada Cronin", "party": "SF", "base": "Maynooth"},
+      {"name": "Naoise Ó Cearúil", "party": "FF", "base": "Maynooth"},
+      {"name": "Joe Neville", "party": "FG", "base": "Leixlip"}
+    ],
+    "Kildare South": [
+      {"name": "Seán Ó Fearghaíl", "party": "FF", "base": "Kildare"},
+      {"name": "Martin Heydon", "party": "FG", "base": "Kildare South"},
+      {"name": "Shónagh Ní Raghallaigh", "party": "SF", "base": "Kildare South"},
+      {"name": "Mark Wall", "party": "LAB", "base": "Athy"}
+    ],
+    "Laois": [
+      {"name": "Willie Aird", "party": "FG", "base": "Portlaoise"},
+      {"name": "Seán Fleming", "party": "FF", "base": "Portarlington"},
+      {"name": "Brian Stanley", "party": "IND", "base": "Portlaoise"}
+    ],
+    "Limerick City": [
+      {"name": "Willie O'Dea", "party": "FF", "base": "Limerick city"},
+      {"name": "Kieran O'Donnell", "party": "FG", "base": "Limerick city"},
+      {"name": "Maurice Quinlivan", "party": "SF", "base": "Limerick city"},
+      {"name": "Conor Sheehan", "party": "LAB", "base": "Limerick city"}
+    ],
+    "Limerick County": [
+      {"name": "Patrick O'Donovan", "party": "FG", "base": "Newcastle West"},
+      {"name": "Richard O'Donoghue", "party": "II", "base": "Kilmallock"},
+      {"name": "Niall Collins", "party": "FF", "base": "Limerick County"}
+    ],
+    "Longford-Westmeath": [
+      {"name": "Peter Burke", "party": "FG", "base": "Mullingar"},
+      {"name": "Sorca Clarke", "party": "SF", "base": "Longford-Westmeath"},
+      {"name": "Kevin Boxer Moran", "party": "IND", "base": "Athlone"},
+      {"name": "Robert Troy", "party": "FF", "base": "Mullingar"},
+      {"name": "Micheál Carrigy", "party": "FG", "base": "Longford"}
+    ],
+    "Louth": [
+      {"name": "Ruairí Ó Murchú", "party": "SF", "base": "Dundalk"},
+      {"name": "Joanna Byrne", "party": "SF", "base": "Drogheda"},
+      {"name": "Paula Butterly", "party": "FG", "base": "Louth"},
+      {"name": "Ged Nash", "party": "LAB", "base": "Drogheda"},
+      {"name": "Erin McGreehan", "party": "FF", "base": "Louth"}
+    ],
+    "Mayo": [
+      {"name": "Rose Conway-Walsh", "party": "SF", "base": "Belmullet"},
+      {"name": "Alan Dillon", "party": "FG", "base": "Castlebar"},
+      {"name": "Dara Calleary", "party": "FF", "base": "Ballina"},
+      {"name": "Keira Keogh", "party": "FG", "base": "Westport"},
+      {"name": "Paul Lawless", "party": "AONTU", "base": "Mayo"}
+    ],
+    "Meath East": [
+      {"name": "Helen McEntee", "party": "FG", "base": "Meath East"},
+      {"name": "Darren O'Rourke", "party": "SF", "base": "Meath East"},
+      {"name": "Thomas Byrne", "party": "FF", "base": "Meath East"},
+      {"name": "Gillian Toole", "party": "IND", "base": "Meath East"}
+    ],
+    "Meath West": [
+      {"name": "Johnny Guirke", "party": "SF", "base": "Meath West"},
+      {"name": "Peadar Toibín", "party": "AONTU", "base": "Navan"},
+      {"name": "Aisling Dempsey", "party": "FF", "base": "Meath West"}
+    ],
+    "Offaly": [
+      {"name": "Carol Nolan", "party": "IND", "base": "Tullamore"},
+      {"name": "Tony McCormack", "party": "FF", "base": "Tullamore"},
+      {"name": "John Clendennen", "party": "FG", "base": "Offaly"}
+    ],
+    "Roscommon-Galway": [
+      {"name": "Michael Fitzmaurice", "party": "II", "base": "Roscommon"},
+      {"name": "Claire Kerrane", "party": "SF", "base": "Roscommon"},
+      {"name": "Martin Daly", "party": "FF", "base": "Roscommon-Galway"}
+    ],
+    "Sligo-Leitrim": [
+      {"name": "Frank Feighan", "party": "FG", "base": "Boyle"},
+      {"name": "Martin Kenny", "party": "SF", "base": "Leitrim"},
+      {"name": "Eamon Scanlon", "party": "FF", "base": "Sligo"},
+      {"name": "Marian Harkin", "party": "II", "base": "Sligo"}
+    ],
+    "Tipperary North": [
+      {"name": "Michael Lowry", "party": "IND", "base": "Thurles"},
+      {"name": "Alan Kelly", "party": "LAB", "base": "Nenagh"},
+      {"name": "Ryan O'Meara", "party": "FF", "base": "Nenagh"}
+    ],
+    "Tipperary South": [
+      {"name": "Mattie McGrath", "party": "IND", "base": "Newcastle"},
+      {"name": "Michael Murphy", "party": "FG", "base": "Clonmel"},
+      {"name": "Séamus Healy", "party": "IND", "base": "Clonmel"}
+    ],
+    "Waterford": [
+      {"name": "David Cullinane", "party": "SF", "base": "Waterford city"},
+      {"name": "John Cummins", "party": "FG", "base": "Waterford"},
+      {"name": "Mary Butler", "party": "FF", "base": "Waterford"},
+      {"name": "Conor McGuinness", "party": "SF", "base": "Ring"}
+    ],
+    "Wexford": [
+      {"name": "Verona Murphy", "party": "IND", "base": "New Ross"},
+      {"name": "James Browne", "party": "FF", "base": "Enniscorthy"},
+      {"name": "Johnny Mythen", "party": "SF", "base": "Wexford"},
+      {"name": "George Lawlor", "party": "LAB", "base": "Wexford"}
+    ],
+    "Wicklow": [
+      {"name": "Simon Harris", "party": "FG", "base": "Greystones"},
+      {"name": "Jennifer Whitmore", "party": "SD", "base": "Greystones"},
+      {"name": "John Brady", "party": "SF", "base": "Wicklow"},
+      {"name": "Edward Timmins", "party": "FG", "base": "Baltinglass"}
+    ],
+    "Wicklow-Wexford": [
+      {"name": "Brian Brennan", "party": "FG", "base": "Wicklow-Wexford"},
+      {"name": "Fionntán Ó Súilleabháin", "party": "SF", "base": "Gorey"},
+      {"name": "Malcolm Byrne", "party": "FF", "base": "Gorey"}
+    ]
+  }
+}

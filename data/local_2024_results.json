@@ -1,0 +1,2595 @@
+{
+  "Carlow": {
+    "council": "Carlow",
+    "constitid": 109,
+    "votes": {
+      "FF": 3389,
+      "FG": 1716,
+      "II": 590,
+      "PBP": 418,
+      "SF": 742,
+      "TIP": 171,
+      "IND": 289,
+      "GP": 240,
+      "NP": 157,
+      "IF": 141,
+      "IFP": 132
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Muinebeag": {
+    "council": "Carlow",
+    "constitid": 494,
+    "votes": {
+      "FG": 2675,
+      "LAB": 1090,
+      "SF": 1228,
+      "FF": 1805,
+      "GP": 295
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Tullow": {
+    "council": "Carlow",
+    "constitid": 248,
+    "votes": {
+      "FF": 1697,
+      "IND": 3065,
+      "FG": 1949,
+      "SF": 762,
+      "PBP": 178,
+      "NP": 146
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Bailieborough-Cootehill": {
+    "council": "Cavan",
+    "constitid": 495,
+    "votes": {
+      "AONTU": 1770,
+      "FG": 3076,
+      "SF": 2147,
+      "FF": 3498,
+      "II": 647,
+      "IND": 869
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Ballyjamesduff": {
+    "council": "Cavan",
+    "constitid": 112,
+    "votes": {
+      "II": 1874,
+      "FG": 4472,
+      "FF": 2121,
+      "SF": 1603,
+      "TIP": 958,
+      "AONTU": 761,
+      "IFP": 109
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Cavan-Belturbet": {
+    "council": "Cavan",
+    "constitid": 496,
+    "votes": {
+      "FF": 3753,
+      "IND": 1693,
+      "SF": 1892,
+      "FG": 2005,
+      "LAB": 338,
+      "AONTU": 225,
+      "GP": 104
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Ennis": {
+    "council": "Clare",
+    "constitid": 114,
+    "votes": {
+      "FF": 5230,
+      "FG": 2766,
+      "SF": 1191,
+      "GP": 705,
+      "SD": 598,
+      "IND": 863,
+      "LAB": 423
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Ennistymon": {
+    "council": "Clare",
+    "constitid": 256,
+    "votes": {
+      "FG": 4038,
+      "FF": 3163,
+      "GP": 1150,
+      "OTH": 234,
+      "SF": 273,
+      "TIP": 127,
+      "LAB": 92
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Killaloe": {
+    "council": "Clare",
+    "constitid": 115,
+    "votes": {
+      "FG": 3868,
+      "FF": 4337,
+      "II": 860,
+      "SD": 613,
+      "SF": 379,
+      "GP": 347
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Kilrush": {
+    "council": "Clare",
+    "constitid": 257,
+    "votes": {
+      "IND": 2628,
+      "FF": 4384,
+      "FG": 1835,
+      "II": 945,
+      "SF": 490,
+      "GP": 332,
+      "IFP": 287
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Shannon": {
+    "council": "Clare",
+    "constitid": 116,
+    "votes": {
+      "FF": 3920,
+      "SF": 1596,
+      "FG": 3101,
+      "IND": 2548,
+      "AONTU": 275,
+      "GP": 201
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Cork City North East": {
+    "council": "Cork City",
+    "constitid": 119,
+    "votes": {
+      "II": 3134,
+      "LAB": 2005,
+      "FG": 2229,
+      "FF": 1827,
+      "IND": 1144,
+      "GP": 906,
+      "SF": 1250,
+      "PBP": 623,
+      "TIP": 347,
+      "SD": 416
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Cork City North West": {
+    "council": "Cork City",
+    "constitid": 120,
+    "votes": {
+      "FF": 3503,
+      "FG": 1872,
+      "SF": 3144,
+      "PBP": 733,
+      "TIP": 724,
+      "GP": 460,
+      "AONTU": 570,
+      "IND": 535,
+      "SD": 391,
+      "LAB": 337
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Cork City South Central": {
+    "council": "Cork City",
+    "constitid": 121,
+    "votes": {
+      "FG": 1870,
+      "FF": 2026,
+      "SD": 1081,
+      "SF": 1462,
+      "IND": 1749,
+      "GP": 883,
+      "AONTU": 527,
+      "LAB": 338,
+      "IF": 330,
+      "PBP": 226,
+      "II": 200
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Cork City South East": {
+    "council": "Cork City",
+    "constitid": 122,
+    "votes": {
+      "FF": 4054,
+      "IND": 2232,
+      "FG": 3859,
+      "GP": 1186,
+      "LAB": 1205,
+      "SF": 1459,
+      "SD": 799,
+      "RAB": 523,
+      "TIP": 348
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Cork City South West": {
+    "council": "Cork City",
+    "constitid": 123,
+    "votes": {
+      "FF": 5238,
+      "FG": 2950,
+      "SF": 2365,
+      "LAB": 1240,
+      "II": 1137,
+      "SD": 1008,
+      "AONTU": 718,
+      "GP": 682,
+      "IND": 709
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Bandon-Kinsale": {
+    "council": "Cork County",
+    "constitid": 497,
+    "votes": {
+      "IND": 2999,
+      "II": 2380,
+      "FG": 4780,
+      "SD": 1800,
+      "FF": 3827,
+      "SF": 443,
+      "GP": 272,
+      "TIP": 145
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Bantry-West Cork": {
+    "council": "Cork County",
+    "constitid": 498,
+    "votes": {
+      "II": 2386,
+      "IND": 3210,
+      "FG": 2258,
+      "FF": 2610,
+      "SD": 994,
+      "GP": 294,
+      "AONTU": 289,
+      "SF": 258
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Carrigaline": {
+    "council": "Cork County",
+    "constitid": 279,
+    "votes": {
+      "FF": 6158,
+      "IND": 2856,
+      "FG": 2662,
+      "SF": 1353,
+      "GP": 550,
+      "SD": 455,
+      "LAB": 361
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Cobh": {
+    "council": "Cork County",
+    "constitid": 127,
+    "votes": {
+      "FF": 3142,
+      "FG": 4077,
+      "II": 1293,
+      "LAB": 1547,
+      "GP": 834,
+      "SF": 620,
+      "OTH": 559,
+      "PBP": 492,
+      "IND": 357
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Fermoy": {
+    "council": "Cork County",
+    "constitid": 129,
+    "votes": {
+      "IND": 4648,
+      "FG": 3683,
+      "FF": 5280,
+      "LAB": 915,
+      "IF": 899,
+      "SF": 725,
+      "GP": 189,
+      "II": 162
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Kanturk": {
+    "council": "Cork County",
+    "constitid": 269,
+    "votes": {
+      "FF": 4230,
+      "FG": 4222,
+      "AONTU": 953,
+      "SF": 536,
+      "IND": 509,
+      "SD": 416,
+      "II": 398,
+      "GP": 154
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Macroom": {
+    "council": "Cork County",
+    "constitid": 277,
+    "votes": {
+      "FF": 5302,
+      "FG": 7027,
+      "IND": 1478,
+      "II": 1337,
+      "SF": 1117,
+      "GP": 939,
+      "AONTU": 588
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Mallow": {
+    "council": "Cork County",
+    "constitid": 268,
+    "votes": {
+      "FG": 5186,
+      "LAB": 2239,
+      "FF": 2405,
+      "SF": 866,
+      "AONTU": 362,
+      "TIP": 322,
+      "SD": 233,
+      "GP": 134
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Midleton": {
+    "council": "Cork County",
+    "constitid": 270,
+    "votes": {
+      "IND": 4625,
+      "FG": 4319,
+      "SD": 1606,
+      "FF": 2682,
+      "AONTU": 692,
+      "SF": 715,
+      "II": 595,
+      "IF": 368,
+      "GP": 387,
+      "TIP": 211
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Skibbereen-West Cork": {
+    "council": "Cork County",
+    "constitid": 499,
+    "votes": {
+      "FG": 3829,
+      "FF": 4326,
+      "SD": 1249,
+      "II": 1277,
+      "IND": 3100,
+      "SF": 552,
+      "LAB": 450,
+      "GP": 214,
+      "AONTU": 187
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Buncrana": {
+    "council": "Donegal",
+    "constitid": 282,
+    "votes": {
+      "SF": 3701,
+      "100R": 1587,
+      "FF": 2114,
+      "TIP": 567,
+      "FG": 499,
+      "IND": 341,
+      "AONTU": 159,
+      "GP": 89
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Carndonagh": {
+    "council": "Donegal",
+    "constitid": 500,
+    "votes": {
+      "100R": 2253,
+      "FF": 2069,
+      "SF": 1258,
+      "LAB": 1001,
+      "FG": 736,
+      "IND": 374,
+      "TIP": 193,
+      "GP": 55
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Donegal": {
+    "council": "Donegal",
+    "constitid": 132,
+    "votes": {
+      "FF": 2924,
+      "SF": 3526,
+      "IND": 4464,
+      "FG": 2555,
+      "AONTU": 280,
+      "TIP": 140
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Glenties": {
+    "council": "Donegal",
+    "constitid": 133,
+    "votes": {
+      "IND": 5567,
+      "FF": 2430,
+      "SF": 2789,
+      "100R": 889,
+      "FG": 751,
+      "AONTU": 461,
+      "LAB": 287
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Letterkenny": {
+    "council": "Donegal",
+    "constitid": 135,
+    "votes": {
+      "FF": 4198,
+      "SF": 1936,
+      "100R": 1289,
+      "FG": 1248,
+      "IND": 3021,
+      "AONTU": 785,
+      "LAB": 226,
+      "TIP": 150,
+      "GP": 176
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Lifford-Stranorlar": {
+    "council": "Donegal",
+    "constitid": 501,
+    "votes": {
+      "SF": 2657,
+      "IND": 3489,
+      "FG": 1779,
+      "FF": 2161,
+      "100R": 880,
+      "AONTU": 434
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Milford": {
+    "council": "Donegal",
+    "constitid": 281,
+    "votes": {
+      "IND": 4599,
+      "FF": 1563,
+      "SF": 934,
+      "100R": 502,
+      "FG": 500,
+      "AONTU": 132
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Artane-Whitehall": {
+    "council": "Dublin City",
+    "constitid": 329,
+    "votes": {
+      "FF": 2083,
+      "SF": 2783,
+      "INDL": 1365,
+      "FG": 2100,
+      "SD": 2319,
+      "IND": 2217,
+      "GP": 891,
+      "LAB": 488,
+      "PBP": 264
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Ballyfermot-Drimnagh": {
+    "council": "Dublin City",
+    "constitid": 137,
+    "votes": {
+      "FF": 1849,
+      "IND": 2815,
+      "PBP": 1304,
+      "II": 821,
+      "GP": 981,
+      "SF": 1347,
+      "RTC": 853,
+      "LAB": 551,
+      "IFP": 658,
+      "FG": 577,
+      "SD": 531
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Ballymun-Finglas": {
+    "council": "Dublin City",
+    "constitid": 330,
+    "votes": {
+      "FF": 5814,
+      "IND": 4676,
+      "PBP": 1249,
+      "SF": 6422,
+      "SD": 2352,
+      "NP": 930,
+      "AONTU": 1904,
+      "GP": 1776,
+      "FG": 1102,
+      "LAB": 952
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Cabra-Glasnevin": {
+    "council": "Dublin City",
+    "constitid": 326,
+    "votes": {
+      "IND": 2207,
+      "GP": 1869,
+      "SF": 2884,
+      "SD": 1350,
+      "FG": 3137,
+      "FF": 2127,
+      "LAB": 1579,
+      "AONTU": 549,
+      "PBP": 472,
+      "NP": 303,
+      "WP": 321,
+      "TIP": 246
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Clontarf": {
+    "council": "Dublin City",
+    "constitid": 141,
+    "votes": {
+      "FG": 3519,
+      "FF": 4004,
+      "IND": 3361,
+      "SD": 2189,
+      "GP": 1705,
+      "LAB": 1685,
+      "SF": 1422,
+      "AONTU": 984,
+      "PBP": 1132
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Donaghmede": {
+    "council": "Dublin City",
+    "constitid": 316,
+    "votes": {
+      "FF": 4271,
+      "SD": 1387,
+      "SF": 2303,
+      "FG": 1975,
+      "IND": 911,
+      "LAB": 943,
+      "AONTU": 617,
+      "TIP": 466,
+      "PBP": 426,
+      "GP": 359
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Kimmage-Rathmines": {
+    "council": "Dublin City",
+    "constitid": 502,
+    "votes": {
+      "RTC": 1786,
+      "GP": 2026,
+      "LAB": 1811,
+      "FG": 3377,
+      "SD": 1652,
+      "SF": 1573,
+      "FF": 1570,
+      "II": 851,
+      "IND": 931,
+      "PBP": 711,
+      "TIP": 309
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "North Inner City": {
+    "council": "Dublin City",
+    "constitid": 143,
+    "votes": {
+      "FG": 1143,
+      "GP": 974,
+      "IND": 3739,
+      "SF": 1413,
+      "SD": 1206,
+      "PBP": 875,
+      "FF": 573,
+      "LAB": 313
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Pembroke": {
+    "council": "Dublin City",
+    "constitid": 323,
+    "votes": {
+      "FG": 4119,
+      "GP": 1973,
+      "LAB": 1925,
+      "FF": 1177,
+      "SD": 731,
+      "IND": 669,
+      "PBP": 410,
+      "SF": 383,
+      "TIP": 294
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "South East Inner City": {
+    "council": "Dublin City",
+    "constitid": 503,
+    "votes": {
+      "GP": 1094,
+      "SF": 1363,
+      "SD": 613,
+      "IND": 1060,
+      "FG": 746,
+      "LAB": 861,
+      "PBP": 526,
+      "AONTU": 392,
+      "FF": 517,
+      "TIP": 98
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "South West Inner City": {
+    "council": "Dublin City",
+    "constitid": 504,
+    "votes": {
+      "GP": 1594,
+      "LAB": 1017,
+      "SD": 903,
+      "FF": 860,
+      "SF": 1000,
+      "IND": 1380,
+      "PBP": 591,
+      "FG": 412,
+      "AONTU": 312,
+      "TIP": 239
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Blackrock": {
+    "council": "DLR",
+    "constitid": 146,
+    "votes": {
+      "FG": 4788,
+      "FF": 1823,
+      "GP": 1195,
+      "LAB": 912,
+      "IND": 1385,
+      "SD": 631,
+      "PBP": 572,
+      "AONTU": 488,
+      "SF": 374
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Dun Laoghaire": {
+    "council": "DLR",
+    "constitid": 148,
+    "votes": {
+      "FG": 5069,
+      "GP": 1749,
+      "PBP": 1568,
+      "LAB": 1259,
+      "FF": 2064,
+      "AONTU": 997,
+      "SF": 937,
+      "SD": 900,
+      "IND": 1000
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Dundrum": {
+    "council": "DLR",
+    "constitid": 147,
+    "votes": {
+      "IND": 3195,
+      "FG": 3893,
+      "FF": 1815,
+      "LAB": 1277,
+      "GP": 1201,
+      "AONTU": 964,
+      "SD": 862,
+      "SF": 900,
+      "TIP": 204
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Glencullen-Sandyford": {
+    "council": "DLR",
+    "constitid": 505,
+    "votes": {
+      "IND": 4271,
+      "LAB": 1869,
+      "GP": 1140,
+      "FG": 1858,
+      "FF": 1102,
+      "SF": 583,
+      "SD": 379
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Killiney-Shankill": {
+    "council": "DLR",
+    "constitid": 506,
+    "votes": {
+      "LAB": 2183,
+      "FG": 4433,
+      "IND": 2521,
+      "GP": 966,
+      "SF": 897,
+      "PBP": 735,
+      "FF": 864,
+      "SD": 686
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Stillorgan": {
+    "council": "DLR",
+    "constitid": 151,
+    "votes": {
+      "FG": 5589,
+      "FF": 1258,
+      "GP": 1080,
+      "SD": 849,
+      "IND": 1167,
+      "LAB": 304,
+      "SF": 277
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Balbriggan": {
+    "council": "Fingal",
+    "constitid": 152,
+    "votes": {
+      "IND": 3871,
+      "LAB": 1595,
+      "FG": 1441,
+      "SF": 1482,
+      "GP": 1062,
+      "FF": 817,
+      "PBP": 433,
+      "IFP": 323
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Blanchardstown-Mulhuddart": {
+    "council": "Fingal",
+    "constitid": 507,
+    "votes": {
+      "SF": 1239,
+      "LAB": 685,
+      "FF": 1102,
+      "PBP": 478,
+      "NP": 456,
+      "FG": 572,
+      "AONTU": 467,
+      "IND": 550,
+      "SD": 365,
+      "TIP": 139,
+      "GP": 95
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Castleknock": {
+    "council": "Fingal",
+    "constitid": 153,
+    "votes": {
+      "FG": 4044,
+      "PBP": 1553,
+      "FF": 2250,
+      "AONTU": 1674,
+      "SF": 1115,
+      "GP": 1015,
+      "LAB": 1937,
+      "SD": 519
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Howth-Malahide": {
+    "council": "Fingal",
+    "constitid": 508,
+    "votes": {
+      "SD": 3272,
+      "FG": 4150,
+      "IND": 3208,
+      "FF": 4399,
+      "LAB": 2114,
+      "GP": 1591,
+      "SF": 1287,
+      "AONTU": 896
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Ongar": {
+    "council": "Fingal",
+    "constitid": 509,
+    "votes": {
+      "IND": 2057,
+      "SF": 1700,
+      "AONTU": 822,
+      "FF": 1475,
+      "FG": 860,
+      "SD": 398,
+      "PBP": 449,
+      "IFP": 427,
+      "GP": 203,
+      "LAB": 160
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Rush-Lusk": {
+    "council": "Fingal",
+    "constitid": 510,
+    "votes": {
+      "LAB": 4901,
+      "FG": 1387,
+      "SD": 1076,
+      "IND": 1778,
+      "FF": 2042,
+      "SF": 747,
+      "GP": 320
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Swords": {
+    "council": "Fingal",
+    "constitid": 156,
+    "votes": {
+      "I4C": 2000,
+      "FF": 2638,
+      "FG": 1642,
+      "IND": 2648,
+      "LAB": 883,
+      "SF": 2045,
+      "GP": 848,
+      "PBP": 414
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Galway City Central": {
+    "council": "Galway City",
+    "constitid": 157,
+    "votes": {
+      "IND": 1718,
+      "FG": 2164,
+      "SD": 575,
+      "FF": 732,
+      "LAB": 643,
+      "SF": 498,
+      "AONTU": 307,
+      "PBP": 304,
+      "GP": 319,
+      "IFP": 169,
+      "II": 98,
+      "TIP": 79
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Galway City East": {
+    "council": "Galway City",
+    "constitid": 158,
+    "votes": {
+      "IND": 2415,
+      "FF": 1767,
+      "LAB": 585,
+      "SF": 624,
+      "FG": 997,
+      "II": 413,
+      "SD": 303,
+      "GP": 287,
+      "TIP": 127,
+      "PBP": 216,
+      "AONTU": 154,
+      "IFP": 113
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Galway City West": {
+    "council": "Galway City",
+    "constitid": 159,
+    "votes": {
+      "IND": 2567,
+      "FG": 1346,
+      "SD": 884,
+      "FF": 1749,
+      "LAB": 673,
+      "GP": 600,
+      "SF": 347,
+      "TIP": 229,
+      "PBP": 190,
+      "IFP": 162
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Athenry-Oranmore": {
+    "council": "Galway County",
+    "constitid": 511,
+    "votes": {
+      "FF": 4122,
+      "IND": 3408,
+      "FG": 3817,
+      "SF": 1005,
+      "GP": 454,
+      "II": 301,
+      "LAB": 409,
+      "TIP": 226
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Ballinasloe": {
+    "council": "Galway County",
+    "constitid": 161,
+    "votes": {
+      "FF": 2410,
+      "II": 2262,
+      "IND": 2055,
+      "FG": 3345,
+      "SF": 1997,
+      "PBP": 364
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Conamara North": {
+    "council": "Galway County",
+    "constitid": 512,
+    "votes": {
+      "IND": 2730,
+      "II": 1525,
+      "FG": 1425,
+      "FF": 1435,
+      "SF": 591,
+      "GP": 248
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Conamara South": {
+    "council": "Galway County",
+    "constitid": 513,
+    "votes": {
+      "II": 2277,
+      "FG": 1350,
+      "SF": 1637,
+      "FF": 2428,
+      "GP": 623,
+      "IND": 1334,
+      "IFP": 122,
+      "TIP": 59
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Gort-Kinvara": {
+    "council": "Galway County",
+    "constitid": 514,
+    "votes": {
+      "FG": 3491,
+      "FF": 3109,
+      "IND": 1761,
+      "GP": 762,
+      "SF": 523,
+      "TIP": 296
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Loughrea": {
+    "council": "Galway County",
+    "constitid": 163,
+    "votes": {
+      "FF": 3930,
+      "FG": 3455,
+      "II": 1746,
+      "SF": 807,
+      "TIP": 197,
+      "GP": 231
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Tuam": {
+    "council": "Galway County",
+    "constitid": 164,
+    "votes": {
+      "FG": 6547,
+      "FF": 4285,
+      "II": 1438,
+      "IND": 1137,
+      "AONTU": 553,
+      "SF": 666,
+      "GP": 257,
+      "LAB": 206,
+      "NP": 149,
+      "TIP": 118
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Castleisland": {
+    "council": "Kerry",
+    "constitid": 516,
+    "votes": {
+      "IND": 5684,
+      "FF": 1541,
+      "FG": 1466,
+      "SF": 727,
+      "AONTU": 125,
+      "GP": 136
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Corca Dhuibhne": {
+    "council": "Kerry",
+    "constitid": 515,
+    "votes": {
+      "FG": 2547,
+      "SF": 1429,
+      "FF": 2352,
+      "GP": 1024,
+      "LAB": 508
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Kenmare": {
+    "council": "Kerry",
+    "constitid": 517,
+    "votes": {
+      "IND": 5954,
+      "FF": 4787,
+      "FG": 1924,
+      "SF": 1030,
+      "GP": 462,
+      "SD": 434,
+      "AONTU": 207,
+      "TIP": 136
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Killarney": {
+    "council": "Kerry",
+    "constitid": 166,
+    "votes": {
+      "IND": 10257,
+      "FF": 1307,
+      "LAB": 1044,
+      "FG": 653,
+      "SF": 587,
+      "GP": 329,
+      "TIP": 101
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Listowel": {
+    "council": "Kerry",
+    "constitid": 167,
+    "votes": {
+      "FF": 3672,
+      "IND": 2637,
+      "FG": 3808,
+      "SF": 3423,
+      "AONTU": 845,
+      "GP": 165,
+      "OTH": 110
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Tralee": {
+    "council": "Kerry",
+    "constitid": 168,
+    "votes": {
+      "FF": 2933,
+      "LAB": 1739,
+      "SF": 3686,
+      "IND": 1858,
+      "FG": 1494,
+      "GP": 651,
+      "NP": 393,
+      "SD": 427,
+      "TIP": 321
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Athy": {
+    "council": "Kildare",
+    "constitid": 169,
+    "votes": {
+      "LAB": 3079,
+      "FG": 1957,
+      "FF": 2371,
+      "II": 903,
+      "SF": 897,
+      "SD": 353,
+      "IFP": 339,
+      "IND": 45
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Celbridge": {
+    "council": "Kildare",
+    "constitid": 367,
+    "votes": {
+      "FF": 1687,
+      "SD": 1412,
+      "FG": 1221,
+      "LAB": 672,
+      "SF": 593,
+      "TIP": 486,
+      "IND": 415,
+      "GP": 389
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Clane": {
+    "council": "Kildare",
+    "constitid": 364,
+    "votes": {
+      "FG": 3037,
+      "GP": 1337,
+      "SD": 1300,
+      "FF": 1013,
+      "SF": 932,
+      "II": 467,
+      "AONTU": 465,
+      "IND": 469,
+      "LAB": 199
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Kildare": {
+    "council": "Kildare",
+    "constitid": 365,
+    "votes": {
+      "FF": 2809,
+      "FG": 2200,
+      "SF": 1024,
+      "SD": 608,
+      "IND": 681,
+      "II": 368,
+      "LAB": 319,
+      "GP": 277
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Leixlip": {
+    "council": "Kildare",
+    "constitid": 368,
+    "votes": {
+      "FG": 2293,
+      "SD": 1767,
+      "FF": 1232,
+      "SF": 586,
+      "GP": 194
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Maynooth": {
+    "council": "Kildare",
+    "constitid": 172,
+    "votes": {
+      "FF": 2975,
+      "FG": 2399,
+      "SD": 1195,
+      "LAB": 1247,
+      "SF": 543,
+      "II": 534,
+      "GP": 498
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Naas": {
+    "council": "Kildare",
+    "constitid": 173,
+    "votes": {
+      "SD": 1975,
+      "FG": 3989,
+      "LAB": 1110,
+      "IND": 1496,
+      "FF": 2166,
+      "II": 755,
+      "GP": 871,
+      "SF": 1017,
+      "TIP": 529
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Newbridge": {
+    "council": "Kildare",
+    "constitid": 366,
+    "votes": {
+      "FG": 4100,
+      "SD": 1460,
+      "FF": 1883,
+      "IND": 1675,
+      "SF": 1027,
+      "AONTU": 692,
+      "LAB": 619,
+      "GP": 189
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Callan-Thomastown": {
+    "council": "Kilkenny",
+    "constitid": 518,
+    "votes": {
+      "FF": 5253,
+      "FG": 3777,
+      "SF": 1393,
+      "GP": 394
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Castlecomer": {
+    "council": "Kilkenny",
+    "constitid": 174,
+    "votes": {
+      "FF": 4785,
+      "FG": 2993,
+      "IND": 1153,
+      "SF": 1020,
+      "II": 354,
+      "TIP": 235
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Kilkenny": {
+    "council": "Kilkenny",
+    "constitid": 371,
+    "votes": {
+      "FF": 3158,
+      "FG": 1719,
+      "IND": 1747,
+      "LAB": 949,
+      "GP": 595,
+      "SD": 524,
+      "SF": 691,
+      "IFP": 309,
+      "PBP": 89
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Piltown": {
+    "council": "Kilkenny",
+    "constitid": 177,
+    "votes": {
+      "FG": 3179,
+      "LAB": 1454,
+      "FF": 2308,
+      "SF": 883,
+      "TIP": 368,
+      "SD": 226,
+      "GP": 116
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Borris-in-Ossory-Mountmellick": {
+    "council": "Laois",
+    "constitid": 519,
+    "votes": {
+      "FG": 4070,
+      "IND": 2845,
+      "FF": 3972,
+      "SF": 872,
+      "GP": 121,
+      "LAB": 99
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Graiguecullen-Portarlington": {
+    "council": "Laois",
+    "constitid": 520,
+    "votes": {
+      "SF": 2144,
+      "FF": 3255,
+      "IND": 2492,
+      "FG": 1803,
+      "II": 682,
+      "LAB": 506,
+      "GP": 214
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Portlaoise": {
+    "council": "Laois",
+    "constitid": 180,
+    "votes": {
+      "SF": 1815,
+      "FG": 2929,
+      "IND": 2729,
+      "FF": 2860,
+      "LAB": 632,
+      "II": 233,
+      "GP": 295,
+      "AONTU": 182
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Ballinamore": {
+    "council": "Leitrim",
+    "constitid": 181,
+    "votes": {
+      "FF": 2020,
+      "FG": 1758,
+      "SF": 1908,
+      "IND": 486,
+      "GP": 329,
+      "II": 103
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Carrick-on-Shannon": {
+    "council": "Leitrim",
+    "constitid": 521,
+    "votes": {
+      "IND": 1748,
+      "FG": 753,
+      "FF": 2009,
+      "SF": 949,
+      "SD": 136,
+      "OTH": 121,
+      "GP": 50
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Manorhamilton": {
+    "council": "Leitrim",
+    "constitid": 183,
+    "votes": {
+      "IND": 2615,
+      "FF": 1593,
+      "SF": 1177,
+      "FG": 736,
+      "GP": 122,
+      "LAB": 103
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Adare-Rathkeale": {
+    "council": "Limerick",
+    "constitid": 522,
+    "votes": {
+      "FG": 5013,
+      "FF": 3553,
+      "II": 2499,
+      "IND": 1286,
+      "SF": 801
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Cappamore-Kilmallock": {
+    "council": "Limerick",
+    "constitid": 523,
+    "votes": {
+      "IND": 5205,
+      "FF": 4140,
+      "FG": 4021,
+      "SF": 1234,
+      "AONTU": 673,
+      "GP": 543,
+      "II": 601
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Limerick City East": {
+    "council": "Limerick",
+    "constitid": 186,
+    "votes": {
+      "FF": 3483,
+      "FG": 3868,
+      "LAB": 1577,
+      "GP": 755,
+      "SF": 1259,
+      "AONTU": 731,
+      "SD": 469,
+      "IND": 586,
+      "RAB": 128
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Limerick City North": {
+    "council": "Limerick",
+    "constitid": 187,
+    "votes": {
+      "IND": 3320,
+      "LAB": 1516,
+      "FG": 2227,
+      "SF": 2259,
+      "SD": 727,
+      "II": 854,
+      "GP": 552,
+      "AONTU": 380,
+      "PBP": 294,
+      "FF": 437,
+      "RAB": 178
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Limerick City West": {
+    "council": "Limerick",
+    "constitid": 188,
+    "votes": {
+      "FG": 4584,
+      "LAB": 1226,
+      "FF": 1895,
+      "SD": 773,
+      "IND": 1819,
+      "II": 577,
+      "SF": 842,
+      "GP": 442
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Newcastle West": {
+    "council": "Limerick",
+    "constitid": 189,
+    "votes": {
+      "IND": 2301,
+      "FG": 4752,
+      "FF": 4067,
+      "SF": 1010,
+      "II": 1227,
+      "OTH": 112
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Ballymahon": {
+    "council": "Longford",
+    "constitid": 190,
+    "votes": {
+      "FG": 2419,
+      "FF": 2173,
+      "IND": 1704,
+      "SF": 562,
+      "TIP": 161
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Granard": {
+    "council": "Longford",
+    "constitid": 191,
+    "votes": {
+      "FG": 4180,
+      "IND": 1413,
+      "FF": 1259,
+      "SF": 253
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Longford": {
+    "council": "Longford",
+    "constitid": 192,
+    "votes": {
+      "FG": 2469,
+      "FF": 2966,
+      "SF": 401,
+      "IND": 703,
+      "TIP": 123,
+      "GP": 92,
+      "PBP": 71
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Ardee": {
+    "council": "Louth",
+    "constitid": 193,
+    "votes": {
+      "IND": 3015,
+      "SF": 1799,
+      "FF": 1105,
+      "FG": 3126,
+      "SD": 310,
+      "LAB": 276,
+      "GP": 93
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Drogheda Rural": {
+    "council": "Louth",
+    "constitid": 405,
+    "votes": {
+      "FG": 1167,
+      "LAB": 1426,
+      "IND": 1350,
+      "SF": 1367,
+      "FF": 428,
+      "IFP": 343,
+      "GP": 239,
+      "TIP": 81
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Drogheda Urban": {
+    "council": "Louth",
+    "constitid": 406,
+    "votes": {
+      "LAB": 1473,
+      "SF": 1865,
+      "IND": 2592,
+      "FF": 883,
+      "FG": 1215,
+      "AONTU": 407,
+      "IFP": 301,
+      "TIP": 253,
+      "GP": 159
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Dundalk South": {
+    "council": "Louth",
+    "constitid": 196,
+    "votes": {
+      "IND": 2839,
+      "FG": 1924,
+      "FF": 2216,
+      "SF": 2918,
+      "GP": 790,
+      "II": 508,
+      "IFP": 560,
+      "PBP": 344
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Dundalk-Carlingford": {
+    "council": "Louth",
+    "constitid": 524,
+    "votes": {
+      "FF": 3440,
+      "SF": 3273,
+      "IND": 688,
+      "FG": 1233,
+      "IFP": 584,
+      "LAB": 473,
+      "GP": 289,
+      "AONTU": 229
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Ballina": {
+    "council": "Mayo",
+    "constitid": 197,
+    "votes": {
+      "FG": 3710,
+      "IND": 4512,
+      "FF": 3477,
+      "SF": 730
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Belmullet": {
+    "council": "Mayo",
+    "constitid": 413,
+    "votes": {
+      "FF": 3200,
+      "FG": 2571,
+      "SF": 1079,
+      "IND": 379,
+      "GP": 117
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Castlebar": {
+    "council": "Mayo",
+    "constitid": 198,
+    "votes": {
+      "IND": 4794,
+      "FG": 4312,
+      "FF": 3992,
+      "SF": 805,
+      "II": 442,
+      "PBP": 246,
+      "LAB": 228,
+      "SD": 154,
+      "TIP": 42
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Claremorris": {
+    "council": "Mayo",
+    "constitid": 199,
+    "votes": {
+      "IND": 4781,
+      "FF": 2496,
+      "FG": 4143,
+      "AONTU": 1177,
+      "II": 676,
+      "SF": 311,
+      "TIP": 92
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Swinford": {
+    "council": "Mayo",
+    "constitid": 409,
+    "votes": {
+      "SF": 2891,
+      "FF": 2785,
+      "FG": 2129,
+      "AONTU": 620,
+      "TIP": 191,
+      "IND": 100
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Westport": {
+    "council": "Mayo",
+    "constitid": 411,
+    "votes": {
+      "II": 1793,
+      "FG": 2743,
+      "IND": 2571,
+      "FF": 1328,
+      "SF": 432,
+      "GP": 293,
+      "IFP": 160
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Ashbourne": {
+    "council": "Meath",
+    "constitid": 201,
+    "votes": {
+      "II": 2685,
+      "IND": 1932,
+      "FG": 2363,
+      "FF": 1340,
+      "SF": 973,
+      "AONTU": 564,
+      "SD": 453,
+      "NP": 247,
+      "GP": 164
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Kells": {
+    "council": "Meath",
+    "constitid": 202,
+    "votes": {
+      "FG": 4708,
+      "FF": 4313,
+      "IND": 1778,
+      "SF": 3200,
+      "AONTU": 709,
+      "II": 257
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Laytown-Bettystown": {
+    "council": "Meath",
+    "constitid": 525,
+    "votes": {
+      "FG": 3679,
+      "IND": 2628,
+      "FF": 3417,
+      "SF": 1803,
+      "LAB": 729,
+      "AONTU": 625,
+      "GP": 357,
+      "II": 207
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Navan": {
+    "council": "Meath",
+    "constitid": 204,
+    "votes": {
+      "SF": 2463,
+      "AONTU": 2090,
+      "IND": 2064,
+      "FG": 2066,
+      "FF": 2633,
+      "GP": 349,
+      "IFP": 297
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Ratoath": {
+    "council": "Meath",
+    "constitid": 205,
+    "votes": {
+      "IND": 5778,
+      "FG": 2931,
+      "FF": 2307,
+      "SF": 905,
+      "LAB": 483,
+      "NP": 309,
+      "GP": 284,
+      "WP": 178,
+      "OTH": 80
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Trim": {
+    "council": "Meath",
+    "constitid": 206,
+    "votes": {
+      "IND": 4439,
+      "FG": 2812,
+      "FF": 1877,
+      "SD": 798,
+      "AONTU": 895,
+      "SF": 826,
+      "LAB": 177
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Ballybay-Clones": {
+    "council": "Monaghan",
+    "constitid": 526,
+    "votes": {
+      "FF": 2356,
+      "FG": 2766,
+      "SF": 2295,
+      "AONTU": 624,
+      "IFP": 422
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Carrickmacross-Castleblayney": {
+    "council": "Monaghan",
+    "constitid": 527,
+    "votes": {
+      "FF": 2125,
+      "FG": 2369,
+      "SF": 4176,
+      "IND": 538,
+      "GP": 444,
+      "AONTU": 308
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Monaghan": {
+    "council": "Monaghan",
+    "constitid": 209,
+    "votes": {
+      "SF": 3503,
+      "FF": 2258,
+      "IND": 2018,
+      "FG": 1957,
+      "GP": 94
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Birr": {
+    "council": "Offaly",
+    "constitid": 210,
+    "votes": {
+      "FF": 3651,
+      "IND": 3732,
+      "FG": 2733,
+      "SF": 927,
+      "SD": 603,
+      "AONTU": 191,
+      "GP": 143
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Edenderry": {
+    "council": "Offaly",
+    "constitid": 211,
+    "votes": {
+      "FF": 3260,
+      "II": 1320,
+      "FG": 1957,
+      "SF": 842,
+      "SD": 617,
+      "GP": 270
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Tullamore": {
+    "council": "Offaly",
+    "constitid": 212,
+    "votes": {
+      "FF": 5206,
+      "FG": 1962,
+      "IND": 2274,
+      "SF": 1417,
+      "IFP": 418,
+      "GP": 394
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Athlone": {
+    "council": "Westmeath",
+    "constitid": 234,
+    "votes": {
+      "IND": 4098,
+      "FF": 2494,
+      "FG": 1403,
+      "II": 310,
+      "GP": 364,
+      "SF": 445,
+      "IFP": 278,
+      "LAB": 149
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Boyle": {
+    "council": "Roscommon",
+    "constitid": 214,
+    "votes": {
+      "IND": 4537,
+      "SF": 2431,
+      "FF": 1707,
+      "FG": 1621,
+      "II": 830,
+      "AONTU": 140,
+      "TIP": 123
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Roscommon": {
+    "council": "Roscommon",
+    "constitid": 215,
+    "votes": {
+      "FF": 4677,
+      "IND": 1390,
+      "II": 1298,
+      "FG": 1911,
+      "SF": 659,
+      "IFP": 272,
+      "GP": 151,
+      "TIP": 76
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Ballymote-Tubbercurry": {
+    "council": "Sligo",
+    "constitid": 528,
+    "votes": {
+      "IND": 3296,
+      "FF": 5537,
+      "FG": 5504,
+      "SF": 1030,
+      "IFP": 596,
+      "PBP": 203
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Sligo-Drumcliff": {
+    "council": "Sligo",
+    "constitid": 529,
+    "votes": {
+      "FG": 2899,
+      "SF": 1449,
+      "IND": 1826,
+      "FF": 2490,
+      "IFP": 298,
+      "GP": 226,
+      "TIP": 114
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Sligo-Strandhill": {
+    "council": "Sligo",
+    "constitid": 530,
+    "votes": {
+      "I4C": 1537,
+      "FF": 1832,
+      "FG": 1158,
+      "LAB": 841,
+      "SF": 1064,
+      "PBP": 737,
+      "IND": 565,
+      "AONTU": 186,
+      "GP": 213,
+      "TIP": 182
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Clondalkin": {
+    "council": "South Dublin",
+    "constitid": 218,
+    "votes": {
+      "IND": 2673,
+      "SF": 2048,
+      "PBP": 1140,
+      "SD": 1565,
+      "FG": 1685,
+      "II": 972,
+      "FF": 1934,
+      "TIP": 362,
+      "LAB": 225,
+      "GP": 197
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Firhouse-Bohernabreena": {
+    "council": "South Dublin",
+    "constitid": 531,
+    "votes": {
+      "IND": 2758,
+      "FG": 3293,
+      "FF": 1864,
+      "SF": 1067,
+      "SD": 583,
+      "GP": 578,
+      "NP": 507,
+      "PBP": 353
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Lucan": {
+    "council": "South Dublin",
+    "constitid": 219,
+    "votes": {
+      "IND": 4838,
+      "FG": 2773,
+      "LAB": 890,
+      "SF": 971,
+      "GP": 592,
+      "PBP": 378,
+      "SD": 383,
+      "TIP": 368,
+      "FF": 360
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Palmerstown-Fonthill": {
+    "council": "South Dublin",
+    "constitid": 532,
+    "votes": {
+      "FF": 1348,
+      "IND": 2441,
+      "SF": 2152,
+      "IFP": 964,
+      "PBP": 762,
+      "AONTU": 669,
+      "FG": 635,
+      "WP": 364,
+      "GP": 219,
+      "LAB": 139
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Rathfarnham-Templeogue": {
+    "council": "South Dublin",
+    "constitid": 533,
+    "votes": {
+      "LAB": 5364,
+      "IND": 2946,
+      "SD": 1056,
+      "FG": 3751,
+      "FF": 2764,
+      "SF": 1117,
+      "GP": 1036,
+      "PBP": 572,
+      "NP": 358,
+      "TIP": 277
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Tallaght Central": {
+    "council": "South Dublin",
+    "constitid": 221,
+    "votes": {
+      "IND": 3895,
+      "FF": 2301,
+      "FG": 1542,
+      "SF": 1992,
+      "PBP": 1528,
+      "IF": 556,
+      "AONTU": 455,
+      "GP": 250,
+      "NP": 121
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Tallaght South": {
+    "council": "South Dublin",
+    "constitid": 222,
+    "votes": {
+      "IND": 2412,
+      "FG": 1172,
+      "SF": 1545,
+      "PBP": 956,
+      "FF": 897,
+      "NP": 401,
+      "GP": 83,
+      "OTH": 74
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Cahir": {
+    "council": "Tipperary",
+    "constitid": 534,
+    "votes": {
+      "IND": 4457,
+      "FG": 1153,
+      "FF": 1252,
+      "SF": 222,
+      "SD": 99
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Carrick-on-Suir": {
+    "council": "Tipperary",
+    "constitid": 224,
+    "votes": {
+      "FF": 3232,
+      "SF": 1659,
+      "LAB": 1486,
+      "FG": 1339,
+      "IND": 1032,
+      "IFP": 299
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Cashel-Tipperary": {
+    "council": "Tipperary",
+    "constitid": 535,
+    "votes": {
+      "NP": 2534,
+      "FG": 2747,
+      "IND": 3482,
+      "FF": 2241,
+      "SF": 1474
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Clonmel": {
+    "council": "Tipperary",
+    "constitid": 226,
+    "votes": {
+      "FG": 3880,
+      "OTH": 1887,
+      "FF": 1512,
+      "IND": 1688,
+      "SF": 602,
+      "GP": 158
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Nenagh": {
+    "council": "Tipperary",
+    "constitid": 227,
+    "votes": {
+      "IND": 5489,
+      "FF": 1527,
+      "LAB": 1210,
+      "SF": 1096,
+      "FG": 738,
+      "GP": 389
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Newport": {
+    "council": "Tipperary",
+    "constitid": 536,
+    "votes": {
+      "LAB": 2346,
+      "IND": 1790,
+      "FG": 1636,
+      "FF": 1249,
+      "SF": 495,
+      "II": 594
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Roscrea-Templemore": {
+    "council": "Tipperary",
+    "constitid": 537,
+    "votes": {
+      "FF": 2985,
+      "IND": 3654,
+      "FG": 1143,
+      "SF": 313,
+      "GP": 117,
+      "LAB": 125
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Thurles": {
+    "council": "Tipperary",
+    "constitid": 538,
+    "votes": {
+      "IND": 4619,
+      "FF": 3024,
+      "FG": 928,
+      "SF": 742
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Dungarvan": {
+    "council": "Waterford",
+    "constitid": 539,
+    "votes": {
+      "FF": 1230,
+      "FG": 3125,
+      "SF": 1821,
+      "LAB": 786,
+      "IND": 1867,
+      "GP": 345
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Lismore": {
+    "council": "Waterford",
+    "constitid": 540,
+    "votes": {
+      "LAB": 958,
+      "FG": 1360,
+      "SF": 988,
+      "IND": 907,
+      "FF": 729,
+      "GP": 145,
+      "TIP": 66
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Portlaw-Kilmacthomas": {
+    "council": "Waterford",
+    "constitid": 541,
+    "votes": {
+      "FG": 3536,
+      "FF": 1527,
+      "IND": 1372,
+      "SF": 1259,
+      "TIP": 94
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Tramore-Waterford City West": {
+    "council": "Waterford",
+    "constitid": 542,
+    "votes": {
+      "FG": 1558,
+      "IND": 2930,
+      "SF": 1619,
+      "FF": 676,
+      "GP": 373,
+      "RAB": 326,
+      "AONTU": 275,
+      "LAB": 239,
+      "II": 151,
+      "OTH": 81
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Waterford City East": {
+    "council": "Waterford",
+    "constitid": 232,
+    "votes": {
+      "IND": 3160,
+      "SF": 1597,
+      "FF": 1534,
+      "FG": 872,
+      "SD": 643,
+      "GP": 630,
+      "TIP": 225
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Waterford City South": {
+    "council": "Waterford",
+    "constitid": 233,
+    "votes": {
+      "IND": 1906,
+      "SF": 2548,
+      "FF": 1289,
+      "LAB": 590,
+      "FG": 634,
+      "SD": 140,
+      "GP": 162,
+      "PBP": 133
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Kinnegad": {
+    "council": "Westmeath",
+    "constitid": 543,
+    "votes": {
+      "LAB": 1457,
+      "SF": 1663,
+      "FF": 2854,
+      "FG": 2107,
+      "II": 591,
+      "IND": 428,
+      "AONTU": 349,
+      "IF": 113,
+      "GP": 121,
+      "TIP": 92
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Moate": {
+    "council": "Westmeath",
+    "constitid": 544,
+    "votes": {
+      "FG": 2185,
+      "FF": 3110,
+      "LAB": 1441,
+      "IND": 1025,
+      "II": 674,
+      "SF": 416,
+      "IFP": 270
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Mullingar": {
+    "council": "Westmeath",
+    "constitid": 467,
+    "votes": {
+      "IND": 1875,
+      "FF": 3237,
+      "FG": 1725,
+      "SF": 771,
+      "LAB": 537,
+      "GP": 431,
+      "IF": 369,
+      "SD": 318
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Enniscorthy": {
+    "council": "Wexford",
+    "constitid": 237,
+    "votes": {
+      "FG": 3212,
+      "FF": 2957,
+      "IND": 2599,
+      "SF": 969,
+      "OTH": 1257,
+      "GP": 259
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Gorey": {
+    "council": "Wexford",
+    "constitid": 238,
+    "votes": {
+      "FF": 3822,
+      "OTH": 2318,
+      "FG": 2240,
+      "SF": 1375,
+      "LAB": 425,
+      "IND": 449,
+      "IF": 389,
+      "GP": 330,
+      "PBP": 133
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Kilmuckridge": {
+    "council": "Wexford",
+    "constitid": 545,
+    "votes": {
+      "IND": 1720,
+      "FF": 2562,
+      "FG": 1371,
+      "OTH": 914,
+      "SF": 921
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "New Ross": {
+    "council": "Wexford",
+    "constitid": 239,
+    "votes": {
+      "OTH": 3192,
+      "FF": 3732,
+      "FG": 1824,
+      "IND": 2254,
+      "SF": 799,
+      "LAB": 463
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Rosslare": {
+    "council": "Wexford",
+    "constitid": 546,
+    "votes": {
+      "AONTU": 2455,
+      "IND": 1949,
+      "FG": 1603,
+      "FF": 1595,
+      "SF": 1071,
+      "OTH": 1143,
+      "LAB": 335,
+      "NP": 125
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Wexford": {
+    "council": "Wexford",
+    "constitid": 240,
+    "votes": {
+      "LAB": 3198,
+      "FG": 1576,
+      "FF": 1832,
+      "IND": 1341,
+      "SF": 1904,
+      "OTH": 1399,
+      "TIP": 145
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Arklow": {
+    "council": "Wicklow",
+    "constitid": 241,
+    "votes": {
+      "FF": 4397,
+      "IND": 2664,
+      "FG": 1343,
+      "SF": 1137,
+      "II": 498,
+      "PBP": 229
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Baltinglass": {
+    "council": "Wicklow",
+    "constitid": 242,
+    "votes": {
+      "IND": 2783,
+      "FG": 4081,
+      "FF": 2346,
+      "SD": 781,
+      "SF": 908,
+      "PBP": 255
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Bray East": {
+    "council": "Wicklow",
+    "constitid": 547,
+    "votes": {
+      "FG": 1114,
+      "GP": 960,
+      "II": 898,
+      "IND": 648,
+      "SF": 705,
+      "LAB": 488,
+      "FF": 556,
+      "AONTU": 424,
+      "SD": 402,
+      "TIP": 162,
+      "PBP": 133
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Bray West": {
+    "council": "Wicklow",
+    "constitid": 548,
+    "votes": {
+      "IND": 3334,
+      "FG": 1742,
+      "SD": 513,
+      "SF": 898,
+      "GP": 381,
+      "LAB": 251
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Greystones": {
+    "council": "Wicklow",
+    "constitid": 244,
+    "votes": {
+      "IND": 4857,
+      "FG": 1867,
+      "SD": 1077,
+      "GP": 1054,
+      "FF": 1041,
+      "SF": 484,
+      "LAB": 384,
+      "PBP": 326,
+      "IFP": 288
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Wicklow": {
+    "council": "Wicklow",
+    "constitid": 245,
+    "votes": {
+      "IND": 3520,
+      "SD": 1751,
+      "LAB": 1045,
+      "FF": 2255,
+      "FG": 2352,
+      "SF": 960,
+      "GP": 291,
+      "II": 126
+    },
+    "electorate": null,
+    "valid_poll": null
+  },
+  "Ennistimon": {
+    "council": "Clare",
+    "constitid": 256,
+    "votes": {
+      "FG": 4038,
+      "FF": 3163,
+      "GP": 1150,
+      "OTH": 234,
+      "SF": 273,
+      "TIP": 127,
+      "LAB": 92
+    },
+    "electorate": null,
+    "valid_poll": null
+  }
+}
