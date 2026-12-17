@@ -1,0 +1,35 @@
+{
+  "description": "Personal vote adjustments. 'add' mode adds excess to party's swing-adjusted share. 'override' mode sets IND vote directly to this value (for GE-only independents).",
+  "adjustments": [
+    {"dail": "Cork North-West", "party": "FF", "excess": 10.5, "candidate": "Michael Moynihan", "lea": "Kanturk", "mode": "add"},
+    {"dail": "Cork South-Central", "party": "FF", "excess": 12.5, "candidate": "Micheál Martin", "lea": "Cork City South East", "mode": "add"},
+    {"dail": "Cork South-West", "party": "II", "excess": 10.8, "candidate": "Michael Collins", "lea": "Bantry-West Cork", "mode": "add"},
+    {"dail": "Dublin Fingal East", "party": "FF", "excess": 8.4, "candidate": "Sean Haughey", "lea": "Artane-Whitehall", "mode": "add"},
+    {"dail": "Dublin South-Central", "party": "SF", "excess": 13.1, "candidate": "Aengus Ó Snodaigh", "lea": "South West Inner City", "mode": "add"},
+    {"dail": "Dublin West", "party": "FF", "excess": 9.1, "candidate": "Jack Chambers", "lea": "Castleknock", "mode": "add"},
+    {"dail": "Kildare North", "party": "FF", "excess": 9.9, "candidate": "James Lawless", "lea": "Naas", "mode": "add"},
+    {"dail": "Limerick City", "party": "FF", "excess": 12.9, "candidate": "Willie O'Dea", "lea": "Limerick City East", "mode": "add"},
+    {"dail": "Limerick County", "party": "II", "excess": 14.3, "candidate": "Richard O'Donoghue", "lea": "Cappamore-Kilmallock", "mode": "add"},
+    {"dail": "Mayo", "party": "FG", "excess": 10.0, "candidate": "Alan Dillon", "lea": "Castlebar", "mode": "add"},
+    {"dail": "Meath West", "party": "AONTU", "excess": 6.9, "candidate": "Peadar Toibín", "lea": "Navan", "mode": "add"},
+    {"dail": "Roscommon-Galway", "party": "II", "excess": 20.8, "candidate": "Michael Fitzmaurice", "lea": "Roscommon", "mode": "add"},
+    {"dail": "Sligo-Leitrim", "party": "II", "excess": 10.5, "candidate": "Marian Harkin", "lea": "Sligo-Strandhill", "mode": "add"},
+    {"dail": "Wicklow", "party": "FG", "excess": 11.4, "candidate": "Simon Harris", "lea": "Greystones", "mode": "add"},
+    {"dail": "Wicklow-Wexford", "party": "FF", "excess": 8.7, "candidate": "James Browne", "lea": "Enniscorthy", "mode": "add"},
+    {"dail": "Louth", "party": "LAB", "excess": 6.1, "candidate": "Ged Nash", "lea": "Drogheda Urban", "mode": "add"},
+    {"dail": "Wexford", "party": "LAB", "excess": 5.3, "candidate": "Brendan Howlin", "lea": "Wexford", "mode": "add"},
+
+    {"dail": "Kerry", "party": "IND", "excess": 37.0, "candidate": "Healy-Raes", "lea": "Killarney", "mode": "override", "note": "Danny/Michael HR dominate south Kerry"},
+    {"dail": "Kerry", "party": "IND", "excess": 25.0, "candidate": "Healy-Rae spillover", "lea": "Kenmare", "mode": "override"},
+    {"dail": "Tipperary South", "party": "IND", "excess": 55.0, "candidate": "Mattie McGrath", "lea": "Cahir", "mode": "override", "note": "Got 45% of entire Tipp South - would be higher in home LEA"},
+    {"dail": "Tipperary North", "party": "IND", "excess": 50.0, "candidate": "Michael Lowry", "lea": "Thurles", "mode": "override", "note": "Got 36% of entire Tipp North - dominant in Thurles"},
+    {"dail": "Laois", "party": "IND", "excess": 45.0, "candidate": "Brian Stanley", "lea": "Portlaoise", "mode": "override", "note": "Got 34% of Laois - based in Portlaoise"},
+    {"dail": "Galway East", "party": "IND", "excess": 30.0, "candidate": "Seán Canney", "lea": "Ballinasloe", "mode": "override"},
+    {"dail": "Galway West", "party": "IND", "excess": 25.0, "candidate": "Catherine Connolly", "lea": "Galway City West", "mode": "override"},
+    {"dail": "Offaly", "party": "IND", "excess": 45.0, "candidate": "Carol Nolan", "lea": "Tullamore", "mode": "override", "note": "Got 32% of Offaly - dominates Tullamore area"},
+    {"dail": "Wexford", "party": "IND", "excess": 35.0, "candidate": "Verona Murphy", "lea": "New Ross", "mode": "override"},
+    {"dail": "Longford-Westmeath", "party": "IND", "excess": 30.0, "candidate": "Kevin Boxer Moran", "lea": "Athlone", "mode": "override"},
+    {"dail": "Tipperary North", "party": "LAB", "excess": 10.0, "candidate": "Alan Kelly", "lea": "Nenagh", "mode": "add"},
+    {"dail": "Wexford", "party": "AONTU", "excess": 8.0, "candidate": "Aisling Maguire", "lea": "Rosslare", "mode": "add", "note": "Strong local showing"}
+  ]
+}

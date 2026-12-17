@@ -2,96 +2,153 @@
 
 ## Overview
 
-This project simulates what the 2024 Irish General Election might have looked like under a First Past the Post (FPTP) electoral system, replacing the current Proportional Representation by Single Transferable Vote (PR-STV) system. It constructs 174 single-seat constituencies of roughly equal population and estimates which party or candidate would win each seat based on first preference vote data.
+This project simulates what the 2024 Irish General Election might have looked like under a First Past the Post (FPTP) electoral system, replacing the current Proportional Representation by Single Transferable Vote (PR-STV) system. It constructs 174 single-seat constituencies of roughly equal population and estimates which party or candidate would win each seat using a three-layer vote estimation model.
 
 ## 1. Building Constituencies
 
 ### Data Sources
-- **Electoral Division (ED) boundaries**: 3,420 EDs from the CSO/Ordnance Survey Ireland, the smallest legally defined administrative areas in the state (Census 2022 boundaries)
+- **Electoral Division (ED) boundaries**: 3,440 EDs from the CSO/Ordnance Survey Ireland, the smallest legally defined administrative areas in the state (Census 2022 boundaries)
 - **ED population**: Census 2022 Small Area Population Statistics (SAPS) from the CSO
 - **Local Electoral Area (LEA) boundaries**: 166 LEAs, each composed of whole EDs
 
 ### Process
-The 3,420 EDs were grouped into 174 single-seat constituencies targeting approximately 29,600 people each (5,149,139 total population ÷ 174 seats), consistent with the constitutional requirement of one TD per 20,000–30,000 people.
-
-An algorithmic approach was used for the initial partition, grouping EDs within merged county zones (Dublin's four council areas merged, as were Cork City/County, Galway City/County, Limerick City/County, Waterford City/County, and North/South Tipperary). Seats were allocated to each zone proportionally using the largest remainder method.
+The 3,440 EDs were grouped into 174 single-seat constituencies targeting approximately 29,600 people each (5.15 million total population / 174 seats). An algorithmic approach was used for the initial partition, grouping EDs within merged county zones (Dublin's four council areas merged, as were Cork City/County, Galway City/County, Limerick City/County, Waterford City/County, and North/South Tipperary). Seats were allocated to each zone proportionally using the largest remainder method.
 
 The algorithm's output was then extensively reviewed and manually adjusted to ensure:
 - **Contiguity**: Every constituency forms a single connected area (verified by graph connectivity of ED adjacency)
-- **Population balance**: All constituencies between 20,529 and 43,905 people (the sole outlier being Blanchardstown, an indivisible 43,905-person ED)
-- **Sensible geography**: City constituencies respect urban boundaries; rural constituencies follow recognisable local boundaries
-- **Recognisable names**: Each constituency is named after the main town or area it contains
-
-A new constituency ("North Cork") was created by taking EDs from four adjacent constituencies to reach exactly 174 seats. One constituency (Edenderry) was dissolved and its EDs distributed among neighbours.
+- **Population balance**: All constituencies between 20,321 and 43,905 people (ratio of 2.16:1, comparable to Westminster)
+- **Urban boundaries**: Top 50 towns checked — all but a few intentional splits (Dundalk, Swords) are contained in a single constituency
+- **County boundaries**: 33 constituencies cross county lines, all at natural border areas (mirroring real Dáil constituencies like Longford-Westmeath, Cavan-Monaghan)
+- **Recognisable names**: Each constituency named after its main town or area
 
 ### Limitations
-- EDs are the atomic unit and cannot be split. Some EDs in commuter-belt areas have very large populations (e.g. Blanchardstown-Blakestown at 43,905, Lucan-Esker at 33,849), forcing their constituencies to be oversized.
-- The population is based on Census 2022 total population, not the electoral register. Constituency populations should ideally be based on eligible voters.
+- EDs are the atomic unit and cannot be split. Some commuter-belt EDs have very large populations (e.g. Blanchardstown-Blakestown at 43,905), forcing their constituencies to be oversized.
+- Population is based on Census 2022 total population, not the electoral register.
 
-## 2. Estimating Vote Shares
+## 2. Estimating Vote Shares: Three-Layer Model
+
+The model estimates vote shares for each FPTP constituency by blending three layers of information, then applying named candidate overrides.
 
 ### Data Sources
-- **2024 Local Election results**: First preference votes for all candidates in all 166 LEAs, scraped from irelandelection.com. Votes are aggregated by party for each LEA.
-- **2024 General Election results**: First preference votes by party for all 43 Dáil constituencies, from the official Oireachtas results book. Individual candidate results for key independent and personal-vote candidates extracted from the same source.
-- **Top independent candidate data**: For each LEA, the first preference vote of the strongest individual independent candidate (as distinct from the aggregate independent vote across all independent candidates).
+- **Census 2022 SAPS**: Demographic data for each ED (age, education, social class, housing type, nationality)
+- **2024 Local Election results**: First preference votes for all candidates in all 166 LEAs, scraped from irelandelection.com
+- **2024 General Election results**: First preference votes by party for all 43 Dáil constituencies, from official Oireachtas results
+- **Top independent candidate data**: Per-LEA first preference vote share for the strongest individual independent candidate
+- **Demographic regression coefficients**: OLS regression fitted at Dáil constituency level, stored in `candidate_personal_votes.json`
 
-### Step 1: Multiplicative National Swing
+### Layer 1: Demographic Baseline
 
-The 2024 local elections (June) and general election (November) had different vote shares nationally. A multiplicative swing is applied to convert local election vote shares to estimated general election shares:
+An OLS regression model predicts each party's vote share from five Census 2022 demographic features, aggregated to constituency level:
 
-For each party p in each LEA:
+1. **Average age** (population-weighted mean from age band data)
+2. **Average education level** (scored 1–6 from no formal to postgraduate)
+3. **Average social class** (scored 1–6 from professional workers to unskilled)
+4. **Percentage apartments** (apartments as % of total dwellings)
+5. **Percentage non-Irish** (born outside Ireland as % of total born)
+
+Features are standardised using the national mean and standard deviation. The regression was trained on 43 Dáil constituencies' 2024 GE results.
+
+Predictive power varies dramatically by party:
+- **Green Party**: R² = 0.61 (highly predictable from demographics)
+- **Sinn Féin**: R² = 0.47
+- **Fianna Fáil**: R² = 0.30
+- **Fine Gael**: R² = 0.22
+- **Independents**: R² < 0 (demographics useless — personal vote dominates)
+
+Parties without a fitted demographic model (minor parties) default to national average vote share.
+
+### Layer 2: Local Election Residual
+
+The 2024 local election results capture geographic voting patterns not explained by demographics — local political culture, incumbency effects, organisational strength.
+
+For each party in each LEA, a multiplicative national swing converts local election shares to estimated GE shares:
 
     adjusted_p = local_p × (GE_national_p / local_national_p)
 
-This preserves local variation while ensuring national totals approximate the actual GE result. Multiplicative swing (rather than additive) was chosen because it preserves zeros: if a party had no local presence, it remains at zero even if the party gained nationally. This prevents personal votes (e.g. a Labour leader's vote in one constituency) from bleeding into areas where Labour had no candidate.
+Multiplicative swing preserves zeros: if a party had no local presence, it stays at zero. For **independents**, the top individual independent's share is used (not the aggregate), since under FPTP only one independent would typically be competitive. The swing target is calibrated to `GE_NATIONAL_IND × 0.52`, reflecting the fact that the top independent captures roughly half the total independent vote nationally.
 
-For **independents**, the top individual independent's vote share is used rather than the aggregate of all independent candidates, since under FPTP multiple independents would split the vote. The swing ratio is calibrated to the average top-independent share nationally rather than the aggregate.
+Shares are population-weighted across EDs within each constituency.
 
-### Step 2: Party Caps
+### Blending Layers 1 and 2
 
-To prevent local election personal votes from creating implausible FPTP outcomes, each party's vote in a given LEA is capped at 1.3× their actual vote in the corresponding Dáil constituency in the 2024 GE. This prevents, for example, a locally popular SD councillor's 30% local vote from translating into an SD FPTP win in an area where SD only polled 13% in the actual general election.
+The demographic and local predictions are blended using per-party weights fitted by leave-one-out cross-validation on the 43 Dáil constituencies:
 
-Independent (IND) votes are exempt from this cap as they are handled separately through the named candidate system.
+    blended_p = w_demo × demographic_p + (1 - w_demo) × local_p
 
-Parties that received exactly 0% in a Dáil constituency (i.e. did not run a candidate) are zeroed out in all LEAs within that constituency.
+Per-party demographic weights (i.e. how much the demographic model contributes):
+| Party | Demo Weight | Meaning |
+|-------|------------|---------|
+| PBP | 0.65 | Mostly demographic |
+| II | 0.60 | Mostly demographic |
+| GP | 0.50 | Equal blend |
+| Aontú | 0.50 | Equal blend |
+| FF | 0.45 | Slightly local |
+| SF | 0.35 | Mostly local |
+| LAB | 0.30 | Mostly local |
+| FG | 0.15 | Almost all local |
+| SD | 0.10 | Almost all local |
+| IND | 0.00 | Pure local (demographics useless) |
 
-### Step 3: Named Candidate Floors
+The overall blend is approximately 30% demographic, 70% local.
 
-Certain candidates — particularly independents with strong personal votes — would be near-certain to win under FPTP. The model identifies these candidates from the actual GE results and assigns each to a specific FPTP constituency.
+### GE Constituency Cap
 
-For each named candidate, a **floor** is set equal to 2× their GE constituency-wide first preference percentage (capped at 50%). The rationale: a candidate who won X% across a multi-seat constituency would concentrate their vote in a single FPTP seat and likely perform significantly better there. The 2× multiplier is a rough estimate of this concentration effect.
+After blending, each party's share is capped at 1.3× their actual vote in the corresponding Dáil constituency in the 2024 GE. This prevents local election personal votes from creating implausible FPTP outcomes (e.g. a locally popular SD councillor's 30% local vote translating to an SD FPTP win where SD only polled 13% in the GE).
 
-The floor is applied at the **FPTP constituency level** (not the LEA level) to prevent vote leakage into adjacent constituencies. Each candidate is assigned to exactly one FPTP constituency based on their known home area or base.
+Parties that received 0% in a Dáil constituency (i.e. did not run) are zeroed out. Independent votes are exempt from this cap.
 
-Named candidates include:
-- **Independent TDs**: Michael Healy-Rae (Killarney), Michael Lowry (Thurles), Brian Stanley (Portlaoise), Carol Nolan (Tullamore), Verona Murphy (New Ross), Mattie McGrath (Cashel), Seán Canney (Ballinasloe), and others
-- **Independent Ireland TDs**: Michael Fitzmaurice (Roscommon), Richard O'Donoghue (Kilmallock), Michael Collins (Bantry), Ken O'Flynn (Mayfield)
-- **Small party leaders**: Peadar Toibín/Aontú (Navan), Alan Kelly/Labour (Nenagh)
-- **Party figures with outsized personal votes**: Willie O'Dea/FF (Limerick East), Micheál Martin/FF (Cork South Central), Simon Harris/FG (Greystones)
+### OTH Fragmentation
 
-### Step 4: Constituency Aggregation
+The "Others" (OTH) category aggregates many separate minor parties (Right to Change, Irish Freedom Party, National Party, etc.). Under FPTP they would each run separately. Before winner determination, the OTH aggregate is halved to represent the largest single minor-party component competing rather than the full aggregate.
 
-Each FPTP constituency's vote shares are computed as the population-weighted average of its constituent EDs' adjusted LEA-level shares. Named candidate floors are then applied. The result is renormalised to 100%, and the party with the highest share wins the seat.
+### Renormalisation
+
+After caps and OTH fragmentation, shares are renormalised to 100%.
+
+### Layer 3: Named Candidate Override
+
+Certain candidates — particularly independents and party figures with outsized personal votes — would be near-certain to win their local seat under FPTP. After renormalisation, named candidate floors are applied.
+
+Each named candidate has a pre-computed `fptp_vote` share derived from their actual GE first preference percentage multiplied by a uniform **1.45× concentration factor**. The rationale: a candidate who won X% across a multi-seat Dáil constituency would concentrate their vote in a smaller single-seat FPTP constituency.
+
+If the model's blended share for a candidate's party is below their `fptp_vote`, the deficit is taken from other parties proportionally. This ensures named candidates always reach at least their concentrated FPTP share without disrupting the overall normalisation.
+
+Each candidate is assigned to exactly one FPTP constituency by UID. Named candidates include:
+- Independent TDs: Michael Healy-Rae, Michael Lowry, Brian Stanley, Carol Nolan, Verona Murphy, Mattie McGrath, Seán Canney, and others
+- Independent Ireland TDs: Michael Fitzmaurice, Richard O'Donoghue, Michael Collins, Ken O'Flynn
+- Small party figures: Peadar Toibín (Aontú), Alan Kelly (Labour)
+- Party figures with outsized personal votes: Willie O'Dea (FF), Micheál Martin (FF), Simon Harris (FG)
+
+### Phantom IND_2: Independent Fragmentation
+
+Under FPTP, multiple independents would typically run in each constituency, fragmenting the independent vote. After determining the winner, a phantom "IND (others)" share is added for display purposes using the ratio of non-top to top independent vote from local election data in that area.
+
+This phantom share is capped at **15 percentage points** to prevent implausible totals in areas with high local-election independent fragmentation.
+
+### Winner Determination
+
+The party with the highest blended share (after all caps, overrides, and renormalisation) wins the seat. The winner is determined from the 11 real parties only — phantom IND_2 and OTH_2 are display-only and do not compete.
 
 ## 3. Key Assumptions and Caveats
 
 ### What the model captures
-- **Geographic variation in party support** at a granular (LEA) level
+- **Geographic variation in party support** at a granular (LEA/ED) level
+- **Demographic predictability** of party support (strong for GP/SF, weak for IND)
 - **The FPTP seat bonus** for large, broadly-supported parties
-- **Strong personal votes** for well-known independent and small-party candidates
+- **Strong personal votes** for well-known candidates
 - **The elimination of small parties** without geographically concentrated support
 
 ### What the model does not capture
-- **Tactical voting**: Under FPTP, voters would behave differently — supporters of smaller parties might vote for a major party to prevent their least-preferred candidate winning, or e.g. PBP, Labour, SD and Green votes might converge on a plausible candidate. 
-- **Different candidate selection**: Parties would run exactly one candidate per constituency under FPTP, changing internal party dynamics significantly.
-- **Campaign effects**: FPTP campaigns are fundamentally different from PR-STV campaigns.
-- **Independent fragmentation**: The model uses the top independent's local share as a proxy, but in practice the independent landscape would be very different under FPTP. Some strong independents would consolidate support; others would be squeezed by tactical voting.
-- **Transfer patterns**: Under PR-STV, lower preferences matter enormously. Under FPTP, only first preferences count. The model uses first preferences throughout, which is appropriate, but the absence of transfers means the "insurance" effect of PR-STV (where smaller parties can be elected on transfers) disappears entirely.
+- **Tactical voting**: Under FPTP, voters would behave differently — supporters of smaller parties might consolidate behind a major party
+- **Different candidate selection**: Parties would run exactly one candidate per constituency
+- **Campaign effects**: FPTP campaigns are fundamentally different from PR-STV campaigns
+- **Transfer patterns**: Under PR-STV, lower preferences matter enormously. Under FPTP, only first preferences count.
+- **Independent consolidation**: In practice, strong independents would likely face fewer independent competitors under FPTP as weaker candidates are squeezed out
 
 ### Known limitations
-- The model over-estimates independent wins in areas with strong local election independent showings but no obvious GE-level independent candidate.
-- The multiplicative swing can produce implausible results where local and general election patterns diverge sharply (e.g. areas where a party ran locally but not in the GE, or vice versa).
-- Population rather than electorate is used for constituency sizing, which may under-represent areas with younger demographics.
+- The IND_2 phantom can still produce high combined independent totals (50%+) in areas with very strong independent TDs (e.g. Portlaoise with Brian Stanley)
+- Per-party blend weights were fitted on 43 Dáil constituencies — a small training set
+- Population rather than electorate is used for constituency sizing
 
 ## 4. Data Sources
 
@@ -99,7 +156,9 @@ Each FPTP constituency's vote shares are computed as the population-weighted ave
 |------|--------|------|
 | ED boundaries | CSO/Ordnance Survey Ireland (data.gov.ie) | 2022 |
 | ED population | Census 2022 SAPS (CSO) | 2022 |
+| ED demographics | Census 2022 SAPS — age, education, social class, housing, nationality | 2022 |
 | LEA boundaries | CSO/Ordnance Survey Ireland (data.gov.ie) | 2022 |
 | Local election results | irelandelection.com | June 2024 |
 | General election results | Houses of the Oireachtas official results | November 2024 |
 | Dáil constituency boundaries | Ordnance Survey Ireland (data.gov.ie) | 2023 |
+| Demographic regression model | OLS fitted to Dáil constituency GE results vs Census features | 2024 |

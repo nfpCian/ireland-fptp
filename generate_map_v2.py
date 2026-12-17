@@ -449,6 +449,7 @@ def main():
     geojson_str = json.dumps(const_geo)
     seat_counts_json = json.dumps(dict(seat_counts))
 
+
     html = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -471,38 +472,54 @@ def main():
   * {{ margin: 0; padding: 0; box-sizing: border-box; }}
   body {{ font-family: var(--sans); background: var(--bg); color: var(--text); font-size: 13px; }}
 
-  /* === TOP BANNER === */
-  #banner {{ position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
-    background: var(--surface); border-bottom: 1px solid var(--border-strong);
-    display: flex; align-items: stretch; }}
+  /* === LEFT SIDEBAR (desktop) — overlay, map unaffected === */
+  #sidebar {{ position: fixed; top: 0; left: 0; bottom: 0; width: 340px; z-index: 1000;
+    background: var(--surface); border-right: 1px solid var(--border-strong);
+    display: flex; flex-direction: column; overflow: hidden;
+    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1); }}
+  #sidebar.collapsed {{ transform: translateX(-284px); }}
 
-  #banner-left {{ padding: 10px 28px; min-width: 240px; border-right: 1px solid var(--border);
-    display: flex; flex-direction: column; justify-content: center; }}
-  #banner-left h1 {{ font-family: var(--serif); font-size: 26px; font-weight: 400;
-    color: var(--text-bright); letter-spacing: -0.01em; white-space: nowrap; }}
-  #banner-left .subtitle {{ font-size: 11px; color: var(--text); margin-top: 2px;
+  #sidebar-header {{ padding: 20px 24px 16px; flex-shrink: 0; white-space: nowrap; overflow: hidden; }}
+  #sidebar-header h1 {{ font-family: var(--serif); font-size: 26px; font-weight: 400;
+    color: var(--text-bright); letter-spacing: -0.01em; }}
+  #sidebar-header .subtitle {{ font-size: 11px; color: var(--text); margin-top: 4px;
     line-height: 1.4; letter-spacing: 0.02em; text-transform: uppercase; }}
 
-  #banner-center {{ flex: 1; padding: 8px 28px; display: flex; flex-direction: column; justify-content: center; }}
+  #sidebar-toggle {{ background: none; border: none; border-top: 1px solid var(--border);
+    color: var(--text); padding: 10px 24px; cursor: pointer; flex-shrink: 0;
+    display: flex; align-items: center; gap: 8px; width: 100%;
+    font-family: var(--sans); font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase;
+    transition: color 0.2s, background 0.2s; }}
+  #sidebar-toggle:hover {{ color: var(--accent); background: rgba(212,162,78,0.06); }}
+  #sidebar-toggle svg {{ transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1); flex-shrink: 0; }}
+  #sidebar.collapsed #sidebar-toggle svg {{ transform: rotate(180deg); }}
+  #sidebar-toggle .toggle-text {{ overflow: hidden; white-space: nowrap; }}
+
+  #sidebar-detail {{ flex: 1; overflow-y: auto; overflow-x: hidden; padding: 0 24px 20px; }}
+  #sidebar.collapsed #sidebar-header,
+  #sidebar.collapsed #sidebar-detail {{ opacity: 0; pointer-events: none;
+    transition: opacity 0.15s ease; }}
+  #sidebar-header, #sidebar-detail {{ transition: opacity 0.2s 0.1s ease; }}
+
   .bar-label {{ font-size: 9px; text-transform: uppercase; letter-spacing: 0.1em;
-    color: var(--text); margin-bottom: 3px; }}
-  .seat-bar {{ display: flex; height: 32px; overflow: hidden; gap: 2px; }}
+    color: var(--text); margin-bottom: 4px; margin-top: 16px; }}
+  .bar-label:first-child {{ margin-top: 0; }}
+  .seat-bar {{ display: flex; height: 28px; overflow: hidden; gap: 2px; }}
   .seat-segment {{ display: flex; align-items: center; justify-content: center;
-    font-family: var(--sans); font-size: 13px; font-weight: 700; color: #fff;
+    font-family: var(--sans); font-size: 12px; font-weight: 700; color: #fff;
     text-shadow: 0 1px 4px rgba(0,0,0,0.6);
-    min-width: 22px; cursor: default; transition: transform 0.12s, filter 0.12s; }}
-  .seat-segment:hover {{ transform: scaleY(1.12); filter: brightness(1.15); }}
-  #party-chips {{ display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 7px; }}
+    min-width: 20px; cursor: default; transition: filter 0.12s; }}
+  .seat-segment:hover {{ filter: brightness(1.15); }}
+  #party-chips {{ display: flex; flex-wrap: wrap; gap: 3px 14px; margin-top: 10px; }}
   .party-chip {{ display: flex; align-items: center; font-size: 12px; white-space: nowrap; }}
   .party-chip .dot {{ width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; flex-shrink: 0; }}
   .party-chip .count {{ font-weight: 700; margin-right: 4px; color: var(--text-bright); }}
   .party-chip .label {{ color: var(--text); font-weight: 400; }}
 
-  #banner-right {{ padding: 6px 20px; border-left: 1px solid var(--border); min-width: 270px;
-    overflow-y: auto; max-height: 100%; display: flex; align-items: center; }}
+  .cmp-section {{ margin-top: 20px; }}
   .cmp-table {{ font-size: 12px; border-collapse: collapse; width: 100%; }}
   .cmp-table td, .cmp-table th {{ padding: 3px 8px; }}
-  .cmp-table th {{ color: var(--text); font-size: 11px; text-align: right; font-weight: 500;
+  .cmp-table th {{ color: var(--text); font-size: 10px; text-align: right; font-weight: 500;
     text-transform: uppercase; letter-spacing: 0.06em; border-bottom: 1px solid var(--border); padding-bottom: 5px; }}
   .cmp-table td:first-child {{ text-align: left; color: var(--text); }}
   .cmp-table td {{ text-align: right; color: var(--text-dim); font-variant-numeric: tabular-nums; }}
@@ -510,20 +527,26 @@ def main():
   .cmp-table tr:hover td {{ color: var(--text-bright); }}
   .cmp-dot {{ display: inline-block; width: 6px; height: 6px; border-radius: 1px; margin-right: 5px; }}
 
-  /* === MAP === */
+  /* === MAP — always fullscreen === */
   #map {{ position: fixed; top: 0; left: 0; right: 0; bottom: 0; }}
 
   /* === INFO PANEL === */
-  #info-panel {{ position: fixed; top: 90px; right: 20px; width: 330px; z-index: 1000;
-    background: var(--surface); border: 1px solid var(--border-strong); border-radius: 4px;
-    padding: 0; box-shadow: 0 12px 48px rgba(0,0,0,0.6);
-    transition: opacity 0.12s, transform 0.12s; pointer-events: none;
-    opacity: 0; transform: translateY(4px); overflow: hidden; }}
-  #info-panel.visible {{ opacity: 1; pointer-events: auto; transform: translateY(0); }}
+  #info-panel {{ position: fixed; top: 16px; right: 16px; width: 330px; z-index: 900;
+    border-radius: 4px; padding: 0; pointer-events: none;
+    opacity: 0; overflow: hidden; display: none; }}
+  #info-panel.visible {{ display: block; opacity: 1; pointer-events: auto;
+    background: var(--surface); border: 1px solid var(--border-strong);
+    box-shadow: 0 12px 48px rgba(0,0,0,0.6);
+    animation: panelIn 0.15s ease-out; }}
+  @keyframes panelIn {{ from {{ opacity: 0; transform: translateX(8px); }} to {{ opacity: 1; transform: translateX(0); }} }}
 
   .panel-header {{ padding: 16px 20px 12px; border-bottom: 1px solid var(--border); }}
+  .panel-header {{ position: relative; }}
   .panel-header h3 {{ font-family: var(--serif); font-size: 20px; font-weight: 400;
-    color: var(--text-bright); letter-spacing: -0.01em; margin-bottom: 6px; }}
+    color: var(--text-bright); letter-spacing: -0.01em; margin-bottom: 6px; padding-right: 28px; }}
+  .panel-close {{ position: absolute; top: 14px; right: 16px; background: none; border: none;
+    color: var(--text-dim); font-size: 18px; cursor: pointer; padding: 0; line-height: 1; }}
+  .panel-close:hover {{ color: var(--text-bright); }}
   .info-meta {{ font-size: 11px; color: var(--text-dim); padding: 1px 0;
     display: flex; justify-content: space-between; }}
   .info-meta span:last-child {{ color: var(--text); }}
@@ -544,50 +567,67 @@ def main():
     font-variant-numeric: tabular-nums; min-width: 42px; text-align: right; }}
   .vote-bar {{ height: 3px; border-radius: 1px; margin: 0 0 2px 18px; opacity: 0.7; }}
 
-  /* === METHODOLOGY === */
-  #method-link {{ position: fixed; bottom: 10px; left: 10px; z-index: 1000;
-    font-size: 10px; color: var(--text-dim); letter-spacing: 0.02em; }}
-  #method-link a {{ color: var(--accent-dim); text-decoration: none; }}
-  #method-link a:hover {{ color: var(--accent); }}
+
 
   /* === RESPONSIVE === */
   @media (max-width: 900px) {{
-    #banner {{ flex-direction: column; }}
-    #banner-left, #banner-right {{ border: none; border-bottom: 1px solid var(--border); }}
-    #banner-right {{ display: none; }}
-    #info-panel {{ width: calc(100% - 32px); right: 16px; left: 16px; }}
+    #sidebar {{ position: fixed; top: 0; left: 0; right: 0; bottom: auto; width: 100% !important;
+      border-right: none; border-bottom: 1px solid var(--border-strong);
+      flex-direction: column; z-index: 1001;
+      transform: none !important; transition: none; }}
+    #sidebar.collapsed {{ transform: none !important; }}
+    #sidebar-header {{ padding: 10px 16px 8px; opacity: 1 !important; pointer-events: auto !important; }}
+    #sidebar-header h1 {{ font-size: 20px; }}
+    #sidebar-detail {{ padding: 0; overflow: hidden;
+      max-height: 500px; opacity: 1 !important; pointer-events: auto !important;
+      transition: max-height 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.2s ease; }}
+    #sidebar.collapsed #sidebar-detail {{ max-height: 0; opacity: 0 !important;
+      transition: max-height 0.25s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.15s ease; }}
+    #sidebar-detail-inner {{ overflow: hidden; padding: 0 16px 12px; }}
+    #sidebar-toggle {{ padding: 8px 16px; }}
+    #sidebar-toggle svg {{ transform: rotate(-90deg) !important;
+      transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1); }}
+    #sidebar.collapsed #sidebar-toggle svg {{ transform: rotate(90deg) !important; }}
+    .cmp-section {{ display: none; }}
+    #info-panel {{ position: fixed !important; top: auto !important; bottom: 12px;
+      left: 12px; right: 12px; width: auto !important;
+      max-height: 38vh; overflow-y: auto; }}
+    .panel-header h3 {{ font-size: 16px; }}
+    .winner-name {{ font-size: 15px; }}
+    .vote-row {{ font-size: 12px; padding: 2px 0; }}
+    .vote-bar {{ height: 2px; }}
+    .seat-bar {{ height: 22px; }}
+    .bar-label {{ font-size: 8px; }}
+    #party-chips {{ gap: 1px 10px; margin-top: 4px; }}
+    .party-chip {{ font-size: 11px; }}
   }}
 </style>
 </head>
 <body>
-<div id="banner">
-  <div id="banner-left">
+<div id="sidebar">
+  <div id="sidebar-header">
     <h1>Ireland Under FPTP</h1>
-    <div class="subtitle">174 single-seat constituencies<br>2024 General Election</div>
+    <div class="subtitle">174 constituencies &middot; 2024 GE</div>
   </div>
-  <div id="banner-center">
-    <div class="bar-label">VOTE SHARE</div>
-    <div id="vote-bar" class="seat-bar" style="height:20px;opacity:0.7"></div>
-    <div class="bar-label" style="margin-top:6px">SEATS</div>
-    <div id="seat-bar" class="seat-bar"></div>
-    <div id="party-chips"></div>
+  <div id="sidebar-detail">
+    <div id="sidebar-detail-inner">
+      <div class="bar-label">VOTE SHARE</div>
+      <div id="vote-bar" class="seat-bar" style="height:18px;opacity:0.7"></div>
+      <div class="bar-label">SEATS</div>
+      <div id="seat-bar" class="seat-bar"></div>
+      <div id="party-chips"></div>
+      <div class="cmp-section">
+        <table class="cmp-table" id="comparison"></table>
+      </div>
+    </div>
   </div>
-  <div id="banner-right">
-    <table class="cmp-table" id="comparison"></table>
-  </div>
+  <button id="sidebar-toggle">
+    <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M10 4l-4 4 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span class="toggle-text">Hide panel</span>
+  </button>
 </div>
 <div id="map"></div>
-<div id="info-panel">
-  <div class="panel-header">
-    <h3>Select a constituency</h3>
-    <div class="info-meta"><span>Hover or click the map</span></div>
-  </div>
-</div>
-<div id="method-link">
-  Three-layer model (demographic + local + personal vote) &middot;
-  <a href="METHODOLOGY.md">Methodology</a> &middot;
-  <a href="DEMOGRAPHICS_ANALYSIS.md">Demographics</a>
-</div>
+<div id="info-panel"></div>
 <script>
 const GEOJSON = {geojson_str};
 const SEAT_COUNTS = {seat_counts_json};
@@ -598,18 +638,9 @@ const PARTY_ORDER = ["FF","FG","SF","LAB","SD","GP","PBP","AONTU","II","IND","OT
 const ACTUAL_SEATS = {{"FF":48,"FG":38,"SF":39,"LAB":11,"SD":11,"GP":1,"PBP":3,"AONTU":2,"II":4,"IND":16,"OTH":1}};
 const VOTE_SHARES = {{"FF":21.9,"FG":20.8,"SF":19.0,"LAB":4.7,"SD":4.8,"GP":3.0,"PBP":2.8,"AONTU":1.7,"II":3.5,"IND":13.2,"OTH":4.6}};
 
-// Adjust map top to sit below banner
-const banner = document.getElementById('banner');
-function setMapTop() {{
-  const h = banner.offsetHeight;
-  document.getElementById('map').style.top = h + 'px';
-  document.getElementById('info-panel').style.top = (h + 10) + 'px';
-  map.invalidateSize();
-}}
-// Set immediately before map init
-document.getElementById('map').style.top = banner.offsetHeight + 'px';
-
-const map = L.map('map', {{ center: [53.0, -7.8], zoom: 7, zoomControl: false }});
+const sidebar = document.getElementById('sidebar');
+const isMobileLayout = window.innerWidth <= 900;
+const map = L.map('map', {{ center: [53.0, -7.8], zoom: isMobileLayout ? 6 : 7, zoomControl: false }});
 L.control.zoom({{ position: 'bottomright' }}).addTo(map);
 
 // Base tiles with labels for town names
@@ -624,22 +655,45 @@ function getStyle(f) {{
 
 const panel = document.getElementById('info-panel');
 let pinned = null;
+const isMobile = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+
+// Sidebar toggle
+const toggleBtn = document.getElementById('sidebar-toggle');
+const toggleText = toggleBtn.querySelector('.toggle-text');
+toggleBtn.addEventListener('click', () => {{
+  sidebar.classList.toggle('collapsed');
+  toggleText.textContent = sidebar.classList.contains('collapsed') ? 'Show results' : 'Hide';
+}});
+if (isMobile) {{
+  sidebar.classList.add('collapsed');
+  toggleText.textContent = 'Show results';
+}}
+
+// Panel close
+function closePanel() {{
+  panel.classList.remove('visible');
+  if (pinned) {{ geojsonLayer.resetStyle(pinned); pinned = null; }}
+}}
 
 function highlightFeature(e) {{
   e.target.setStyle({{ weight: 1.5, color: 'rgba(212,162,78,0.6)', fillOpacity: 0.85 }});
   e.target.bringToFront();
-  if (!pinned) updateInfo(e.target.feature.properties);
+  if (!isMobile && !pinned) updateInfo(e.target.feature.properties);
 }}
 function resetHighlight(e) {{
   geojsonLayer.resetStyle(e.target);
-  if (!pinned) {{ panel.classList.remove('visible'); }}
+  if (!isMobile && !pinned) {{ panel.classList.remove('visible'); }}
 }}
 function clickFeature(e) {{
   if (pinned === e.target) {{
     pinned = null;
     panel.classList.remove('visible');
+    geojsonLayer.resetStyle(e.target);
   }} else {{
+    if (pinned) geojsonLayer.resetStyle(pinned);
     pinned = e.target;
+    e.target.setStyle({{ weight: 1.5, color: 'rgba(212,162,78,0.6)', fillOpacity: 0.85 }});
+    e.target.bringToFront();
     updateInfo(e.target.feature.properties);
   }}
 }}
@@ -664,6 +718,7 @@ function updateInfo(p) {{
 
   panel.innerHTML = `
     <div class="panel-header">
+      <button class="panel-close" onclick="closePanel()">&times;</button>
       <h3>${{p.name}}</h3>
       <div class="info-meta"><span>${{p.county}}</span><span>${{(p.population||0).toLocaleString()}} pop</span></div>
       ${{p.towns ? `<div class="info-meta"><span style="opacity:0.6">${{p.towns}}</span></div>` : ''}}
@@ -682,11 +737,15 @@ const geojsonLayer = L.geoJSON(GEOJSON, {{
     layer.on({{ mouseover: highlightFeature, mouseout: resetHighlight, click: clickFeature }});
   }}
 }}).addTo(map);
+
 setTimeout(() => {{
-  setMapTop();
-  map.setView([53.5, -7.8], 6.5);
+  map.invalidateSize();
+  const params = new URLSearchParams(window.location.search);
+  const z = parseFloat(params.get('z')) || (isMobileLayout ? 6.5 : 7.4);
+  const lat = parseFloat(params.get('lat')) || 53.5;
+  const lng = parseFloat(params.get('lng')) || -7.8;
+  map.setView([lat, lng], z);
 }}, 50);
-window.addEventListener('resize', setMapTop);
 
 // Build seat bar and comparison
 (function() {{

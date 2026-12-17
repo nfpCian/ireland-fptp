@@ -1,0 +1,990 @@
+[
+  {
+    "name": "ENNIS",
+    "pop": 35957,
+    "orphan_guids": [
+      "2ae19629-1ff6-13a3-e055-000000000001",
+      "2ae19629-1fa3-13a3-e055-000000000001",
+      "2ae19629-201b-13a3-e055-000000000001",
+      "2ae19629-1fc7-13a3-e055-000000000001",
+      "2ae19629-1fdc-13a3-e055-000000000001",
+      "2ae19629-1fae-13a3-e055-000000000001",
+      "2ae19629-200f-13a3-e055-000000000001",
+      "2ae19629-2031-13a3-e055-000000000001",
+      "2ae19629-1fb1-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "RATHBORNEY",
+      "LURRAGA",
+      "GLENINAGH",
+      "DERREEN",
+      "DRUMCREEHY",
+      "MOUNT ELVA",
+      "CLOGHAUN",
+      "LISDOONVARNA",
+      "ABBEY"
+    ],
+    "orphan_pop": 3418,
+    "orphan_neighbours": {
+      "CLARINBRIDGE": [
+        "RATHBORNEY",
+        "RATHBORNEY",
+        "LURRAGA",
+        "LURRAGA",
+        "LURRAGA",
+        "DRUMCREEHY",
+        "MOUNT ELVA",
+        "MOUNT ELVA",
+        "LISDOONVARNA",
+        "LISDOONVARNA",
+        "ABBEY",
+        "ABBEY",
+        "ABBEY"
+      ]
+    }
+  },
+  {
+    "name": "BANTRY",
+    "pop": 27316,
+    "orphan_guids": [
+      "2ae19629-1efa-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "BEAR"
+    ],
+    "orphan_pop": 218,
+    "orphan_neighbours": {}
+  },
+  {
+    "name": "BUNCRANA",
+    "pop": 26410,
+    "orphan_guids": [
+      "2ae19629-20f1-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "WHITECASTLE"
+    ],
+    "orphan_pop": 977,
+    "orphan_neighbours": {
+      "KILDERRY": [
+        "WHITECASTLE",
+        "WHITECASTLE",
+        "WHITECASTLE"
+      ]
+    }
+  },
+  {
+    "name": "MAGHERACLOGHER",
+    "pop": 24967,
+    "orphan_guids": [
+      "2ae19629-21c3-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "ARAN"
+    ],
+    "orphan_pop": 478,
+    "orphan_neighbours": {}
+  },
+  {
+    "name": "GRANGE A",
+    "pop": 32180,
+    "orphan_guids": [
+      "2ae19629-1d80-13a3-e055-000000000001",
+      "2ae19629-1ef2-13a3-e055-000000000001",
+      "2ae19629-1d7f-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "GRANGE B",
+      "BALDOYLE",
+      "GRANGE A"
+    ],
+    "orphan_pop": 28132,
+    "orphan_neighbours": {
+      "KINSALEY": [
+        "GRANGE B",
+        "GRANGE B",
+        "BALDOYLE",
+        "BALDOYLE",
+        "GRANGE A",
+        "GRANGE A"
+      ],
+      "AYRFIELD": [
+        "GRANGE B",
+        "BALDOYLE",
+        "GRANGE A",
+        "GRANGE A",
+        "GRANGE A"
+      ],
+      "HOWTH": [
+        "BALDOYLE",
+        "BALDOYLE",
+        "BALDOYLE",
+        "BALDOYLE"
+      ]
+    }
+  },
+  {
+    "name": "SAINT KEVIN'S",
+    "pop": 26958,
+    "orphan_guids": [
+      "2ae19629-1d9f-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "MANSION HOUSE A"
+    ],
+    "orphan_pop": 4298,
+    "orphan_neighbours": {
+      "ROYAL EXCHANGE A": [
+        "MANSION HOUSE A",
+        "MANSION HOUSE A"
+      ],
+      "NORTH DOCK B": [
+        "MANSION HOUSE A"
+      ],
+      "MOUNTJOY A": [
+        "MANSION HOUSE A"
+      ],
+      "SOUTH DOCK": [
+        "MANSION HOUSE A"
+      ]
+    }
+  },
+  {
+    "name": "RATHMINES WEST A",
+    "pop": 25022,
+    "orphan_guids": [
+      "2ae19629-1d9a-13a3-e055-000000000001",
+      "2ae19629-1df1-13a3-e055-000000000001",
+      "2ae19629-1d4f-13a3-e055-000000000001",
+      "2ae19629-1d4e-13a3-e055-000000000001",
+      "2ae19629-1d9c-13a3-e055-000000000001",
+      "2ae19629-1de8-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "KIMMAGE B",
+      "TERENURE B",
+      "CRUMLIN C",
+      "CRUMLIN B",
+      "KIMMAGE D",
+      "RATHMINES WEST E"
+    ],
+    "orphan_pop": 18907,
+    "orphan_neighbours": {
+      "CRUMLIN D": [
+        "KIMMAGE B",
+        "KIMMAGE B",
+        "KIMMAGE B",
+        "TERENURE B",
+        "CRUMLIN C",
+        "CRUMLIN B",
+        "CRUMLIN B",
+        "KIMMAGE D"
+      ],
+      "ROYAL EXCHANGE A": [
+        "KIMMAGE B",
+        "TERENURE B",
+        "CRUMLIN C",
+        "CRUMLIN C",
+        "CRUMLIN C",
+        "CRUMLIN B",
+        "CRUMLIN B",
+        "KIMMAGE D",
+        "KIMMAGE D",
+        "RATHMINES WEST E"
+      ],
+      "TEMPLEOGUE-KIMMAGE MANOR": [
+        "TERENURE B",
+        "TERENURE B",
+        "RATHMINES WEST E"
+      ],
+      "RATHFARNHAM": [
+        "TERENURE B",
+        "RATHMINES WEST E"
+      ],
+      "SAINT KEVIN'S": [
+        "CRUMLIN C"
+      ],
+      "CRUMLIN A": [
+        "CRUMLIN B"
+      ],
+      "USHERS A": [
+        "CRUMLIN B"
+      ],
+      "RATHMINES EAST B": [
+        "RATHMINES WEST E",
+        "RATHMINES WEST E"
+      ]
+    }
+  },
+  {
+    "name": "OUGHTERARD",
+    "pop": 30925,
+    "orphan_guids": [
+      "2ae19629-2369-13a3-e055-000000000001",
+      "2ae19629-2346-13a3-e055-000000000001",
+      "2ae19629-2368-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "INISHMORE",
+      "GORUMNA",
+      "INISHBOFIN"
+    ],
+    "orphan_pop": 2855,
+    "orphan_neighbours": {}
+  },
+  {
+    "name": "BALLINASLOE",
+    "pop": 26017,
+    "orphan_guids": [
+      "2ae19629-239a-13a3-e055-000000000001",
+      "2ae19629-2316-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "MEELICK",
+      "KILMACSHANE"
+    ],
+    "orphan_pop": 530,
+    "orphan_neighbours": {
+      "NENAGH WEST": [
+        "MEELICK",
+        "MEELICK"
+      ],
+      "TULLAMORE": [
+        "MEELICK",
+        "MEELICK",
+        "MEELICK",
+        "KILMACSHANE",
+        "KILMACSHANE"
+      ],
+      "BIRR": [
+        "MEELICK",
+        "KILMACSHANE",
+        "KILMACSHANE",
+        "KILMACSHANE",
+        "KILMACSHANE"
+      ]
+    }
+  },
+  {
+    "name": "KILLORGLIN",
+    "pop": 30044,
+    "orphan_guids": [
+      "2ae19629-2239-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "VALENCIA"
+    ],
+    "orphan_pop": 658,
+    "orphan_neighbours": {}
+  },
+  {
+    "name": "DROICHEAD NUA (NEWBRIDGE)",
+    "pop": 24218,
+    "orphan_guids": [
+      "2ae19629-2280-13a3-e055-000000000001",
+      "2ae19629-22b2-13a3-e055-000000000001",
+      "2ae19629-222d-13a3-e055-000000000001",
+      "2ae19629-22bf-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "CARRAGH",
+      "DROICHEAD NUA (NEWBRIDGE) RURAL",
+      "LADYTOWN",
+      "DROICHEAD NUA (NEWBRIDGE) URBAN"
+    ],
+    "orphan_pop": 13562,
+    "orphan_neighbours": {
+      "NAAS": [
+        "CARRAGH",
+        "LADYTOWN"
+      ],
+      "KILDARE": [
+        "CARRAGH",
+        "CARRAGH",
+        "DROICHEAD NUA (NEWBRIDGE) RURAL",
+        "DROICHEAD NUA (NEWBRIDGE) RURAL",
+        "DROICHEAD NUA (NEWBRIDGE) RURAL",
+        "DROICHEAD NUA (NEWBRIDGE) RURAL",
+        "LADYTOWN",
+        "LADYTOWN",
+        "LADYTOWN",
+        "DROICHEAD NUA (NEWBRIDGE) URBAN"
+      ],
+      "MORRISTOWNBILLER": [
+        "DROICHEAD NUA (NEWBRIDGE) RURAL",
+        "DROICHEAD NUA (NEWBRIDGE) URBAN"
+      ]
+    }
+  },
+  {
+    "name": "KILDARE",
+    "pop": 25385,
+    "orphan_guids": [
+      "2ae19629-226a-13a3-e055-000000000001",
+      "2ae19629-22af-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "OLDCONNELL",
+      "DONORE"
+    ],
+    "orphan_pop": 1903,
+    "orphan_neighbours": {
+      "DROICHEAD NUA (NEWBRIDGE)": [
+        "OLDCONNELL",
+        "OLDCONNELL",
+        "OLDCONNELL",
+        "OLDCONNELL",
+        "DONORE",
+        "DONORE"
+      ],
+      "MORRISTOWNBILLER": [
+        "OLDCONNELL",
+        "OLDCONNELL"
+      ],
+      "CLANE": [
+        "OLDCONNELL",
+        "DONORE",
+        "DONORE",
+        "DONORE",
+        "DONORE"
+      ],
+      "NAAS": [
+        "DONORE"
+      ]
+    }
+  },
+  {
+    "name": "CARRICK-on-SUIR",
+    "pop": 24124,
+    "orphan_guids": [
+      "2ae19629-23ba-13a3-e055-000000000001",
+      "2ae19629-2402-13a3-e055-000000000001",
+      "2ae19629-2401-13a3-e055-000000000001",
+      "2ae19629-23eb-13a3-e055-000000000001",
+      "2ae19629-23f4-13a3-e055-000000000001",
+      "2ae19629-23df-13a3-e055-000000000001",
+      "2ae19629-23fc-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "CALLAN URBAN",
+      "KELLS",
+      "TULLAGHANBROGUE",
+      "SCOTSBOROUGH",
+      "STONYFORD",
+      "EARLSTOWN",
+      "JERPOINT CHURCH"
+    ],
+    "orphan_pop": 5281,
+    "orphan_neighbours": {
+      "KILCULLIHEEN": [
+        "CALLAN URBAN",
+        "KELLS",
+        "KELLS",
+        "TULLAGHANBROGUE",
+        "SCOTSBOROUGH",
+        "STONYFORD",
+        "STONYFORD",
+        "EARLSTOWN",
+        "EARLSTOWN",
+        "JERPOINT CHURCH",
+        "JERPOINT CHURCH",
+        "JERPOINT CHURCH"
+      ],
+      "CASTLECOMER": [
+        "KELLS",
+        "KELLS",
+        "KELLS",
+        "TULLAGHANBROGUE",
+        "TULLAGHANBROGUE",
+        "STONYFORD",
+        "STONYFORD",
+        "EARLSTOWN",
+        "JERPOINT CHURCH"
+      ],
+      "KILKENNY": [
+        "TULLAGHANBROGUE",
+        "TULLAGHANBROGUE",
+        "SCOTSBOROUGH"
+      ],
+      "CARRICKBEG": [
+        "SCOTSBOROUGH"
+      ]
+    }
+  },
+  {
+    "name": "PORTLAOIGHISE",
+    "pop": 32690,
+    "orphan_guids": [
+      "2ae19629-16cb-13a3-e055-000000000001",
+      "2ae19629-16e6-13a3-e055-000000000001",
+      "2ae19629-16f2-13a3-e055-000000000001",
+      "2ae19629-16ab-13a3-e055-000000000001",
+      "2ae19629-16a6-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "KILLABBAN",
+      "ROSSMORE",
+      "NEWTOWN",
+      "ARDOUGH",
+      "BALLYLEHANE"
+    ],
+    "orphan_pop": 1822,
+    "orphan_neighbours": {
+      "MONASTEREVIN": [
+        "KILLABBAN",
+        "KILLABBAN",
+        "KILLABBAN"
+      ],
+      "CASTLECOMER": [
+        "KILLABBAN",
+        "KILLABBAN",
+        "NEWTOWN",
+        "NEWTOWN",
+        "NEWTOWN",
+        "ARDOUGH",
+        "BALLYLEHANE",
+        "BALLYLEHANE",
+        "BALLYLEHANE",
+        "BALLYLEHANE"
+      ],
+      "CARLOW": [
+        "ROSSMORE",
+        "ROSSMORE",
+        "NEWTOWN",
+        "ARDOUGH",
+        "ARDOUGH",
+        "ARDOUGH"
+      ],
+      "TULLOW": [
+        "ROSSMORE",
+        "ARDOUGH",
+        "ARDOUGH"
+      ]
+    }
+  },
+  {
+    "name": "PORTARLINGTON SOUTH",
+    "pop": 29378,
+    "orphan_guids": [
+      "2ae19629-1aee-13a3-e055-000000000001",
+      "2ae19629-1aed-13a3-e055-000000000001",
+      "2ae19629-1ab9-13a3-e055-000000000001",
+      "2ae19629-1a5e-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "MOUNTBRISCOE",
+      "MONASTERORIS",
+      "KILCLONFERT",
+      "CLONMORE"
+    ],
+    "orphan_pop": 2116,
+    "orphan_neighbours": {
+      "INNFIELD": [
+        "MOUNTBRISCOE",
+        "MOUNTBRISCOE",
+        "MOUNTBRISCOE",
+        "MOUNTBRISCOE",
+        "MONASTERORIS",
+        "MONASTERORIS",
+        "MONASTERORIS",
+        "MONASTERORIS",
+        "KILCLONFERT",
+        "KILCLONFERT",
+        "CLONMORE",
+        "CLONMORE",
+        "CLONMORE",
+        "CLONMORE"
+      ],
+      "CLANE": [
+        "MONASTERORIS",
+        "CLONMORE"
+      ],
+      "BIRR": [
+        "MONASTERORIS",
+        "KILCLONFERT",
+        "KILCLONFERT"
+      ],
+      "KINNEGAD": [
+        "KILCLONFERT"
+      ]
+    }
+  },
+  {
+    "name": "WESTPORT",
+    "pop": 26173,
+    "orphan_guids": [
+      "2ae19629-194a-13a3-e055-000000000001",
+      "2ae19629-188c-13a3-e055-000000000001",
+      "2ae19629-18db-13a3-e055-000000000001",
+      "2ae19629-193a-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "CLARE ISLAND",
+      "SLIEVEMORE",
+      "DOOEGA",
+      "ACHILL"
+    ],
+    "orphan_pop": 2552,
+    "orphan_neighbours": {}
+  },
+  {
+    "name": "INNFIELD",
+    "pop": 24906,
+    "orphan_guids": [
+      "2ae19629-182c-13a3-e055-000000000001",
+      "2ae19629-1b65-13a3-e055-000000000001",
+      "2ae19629-18b4-13a3-e055-000000000001",
+      "2ae19629-1b1a-13a3-e055-000000000001",
+      "2ae19629-1b25-13a3-e055-000000000001",
+      "2ae19629-1833-13a3-e055-000000000001",
+      "2ae19629-18b3-13a3-e055-000000000001",
+      "2ae19629-1b10-13a3-e055-000000000001",
+      "2ae19629-1b05-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "TRIM URBAN",
+      "COLLINSTOWN",
+      "RAHINSTOWN",
+      "KILLULAGH",
+      "BALLYNASKEAGH",
+      "KILDALKEY",
+      "INNFIELD",
+      "KINTURK",
+      "KILCUMNY"
+    ],
+    "orphan_pop": 11263,
+    "orphan_neighbours": {
+      "TRIM": [
+        "TRIM URBAN",
+        "RAHINSTOWN",
+        "RAHINSTOWN",
+        "BALLYNASKEAGH",
+        "KILDALKEY",
+        "KILDALKEY",
+        "KILDALKEY",
+        "KILDALKEY",
+        "INNFIELD",
+        "INNFIELD"
+      ],
+      "KINNEGAD": [
+        "COLLINSTOWN",
+        "COLLINSTOWN",
+        "COLLINSTOWN",
+        "COLLINSTOWN",
+        "KILLULAGH",
+        "KILLULAGH",
+        "KILLULAGH",
+        "KILLULAGH",
+        "KILLULAGH",
+        "KILLULAGH",
+        "BALLYNASKEAGH",
+        "BALLYNASKEAGH",
+        "BALLYNASKEAGH",
+        "KINTURK",
+        "KINTURK",
+        "KINTURK",
+        "KILCUMNY",
+        "KILCUMNY",
+        "KILCUMNY"
+      ],
+      "CLANE": [
+        "RAHINSTOWN",
+        "INNFIELD",
+        "INNFIELD",
+        "INNFIELD",
+        "INNFIELD"
+      ],
+      "DUNSHAUGHLIN": [
+        "KILDALKEY"
+      ],
+      "CEANANNAS M\u00d3R": [
+        "KILDALKEY",
+        "KILDALKEY"
+      ]
+    }
+  },
+  {
+    "name": "NAVAN",
+    "pop": 37690,
+    "orphan_guids": [
+      "2ae19629-1893-13a3-e055-000000000001",
+      "2ae19629-1892-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "NAVAN URBAN",
+      "NAVAN RURAL"
+    ],
+    "orphan_pop": 35754,
+    "orphan_neighbours": {
+      "ARDEE": [
+        "NAVAN RURAL"
+      ],
+      "DUNSHAUGHLIN": [
+        "NAVAN RURAL",
+        "NAVAN RURAL",
+        "NAVAN RURAL",
+        "NAVAN RURAL",
+        "NAVAN RURAL"
+      ],
+      "CEANANNAS M\u00d3R": [
+        "NAVAN RURAL"
+      ]
+    }
+  },
+  {
+    "name": "RATOATH",
+    "pop": 26802,
+    "orphan_guids": [
+      "2ae19629-1883-13a3-e055-000000000001",
+      "2ae19629-1814-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "DUNBOYNE",
+      "RATOATH"
+    ],
+    "orphan_pop": 22592,
+    "orphan_neighbours": {
+      "BLANCHARDSTOWN-COOLMINE": [
+        "DUNBOYNE"
+      ],
+      "DUNSHAUGHLIN": [
+        "DUNBOYNE",
+        "RATOATH"
+      ],
+      "BLANCHARDSTOWN-BLAKESTOWN": [
+        "DUNBOYNE"
+      ],
+      "TRIM": [
+        "DUNBOYNE",
+        "DUNBOYNE"
+      ],
+      "DONAGHMORE": [
+        "DUNBOYNE",
+        "RATOATH",
+        "RATOATH"
+      ],
+      "MAYNOOTH": [
+        "DUNBOYNE"
+      ],
+      "LEIXLIP": [
+        "DUNBOYNE"
+      ],
+      "THE WARD": [
+        "DUNBOYNE"
+      ]
+    }
+  },
+  {
+    "name": "BIRR",
+    "pop": 37180,
+    "orphan_guids": [
+      "2ae19629-1ae8-13a3-e055-000000000001",
+      "2ae19629-1a90-13a3-e055-000000000001",
+      "2ae19629-1aa5-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "BALLYCOMMON",
+      "EDENDERRY URBAN",
+      "GEASHILL"
+    ],
+    "orphan_pop": 9930,
+    "orphan_neighbours": {
+      "KINNEGAD": [
+        "BALLYCOMMON",
+        "BALLYCOMMON"
+      ],
+      "TULLAMORE": [
+        "BALLYCOMMON",
+        "BALLYCOMMON",
+        "BALLYCOMMON",
+        "GEASHILL"
+      ],
+      "PORTARLINGTON SOUTH": [
+        "BALLYCOMMON",
+        "EDENDERRY URBAN",
+        "GEASHILL",
+        "GEASHILL"
+      ],
+      "CLANE": [
+        "EDENDERRY URBAN"
+      ],
+      "INNFIELD": [
+        "EDENDERRY URBAN",
+        "GEASHILL",
+        "GEASHILL",
+        "GEASHILL"
+      ],
+      "ABBEYLEIX": [
+        "GEASHILL"
+      ]
+    }
+  },
+  {
+    "name": "TULLAMORE",
+    "pop": 35588,
+    "orphan_guids": [
+      "2ae19629-234d-13a3-e055-000000000001",
+      "2ae19629-1ab0-13a3-e055-000000000001",
+      "2ae19629-2358-13a3-e055-000000000001",
+      "2ae19629-237b-13a3-e055-000000000001",
+      "2ae19629-2380-13a3-e055-000000000001",
+      "2ae19629-2048-13a3-e055-000000000001",
+      "2ae19629-2105-13a3-e055-000000000001",
+      "2ae19629-2333-13a3-e055-000000000001",
+      "2ae19629-2101-13a3-e055-000000000001",
+      "2ae19629-1a61-13a3-e055-000000000001",
+      "2ae19629-1a5d-13a3-e055-000000000001",
+      "2ae19629-232d-13a3-e055-000000000001",
+      "2ae19629-22ea-13a3-e055-000000000001",
+      "2ae19629-2325-13a3-e055-000000000001",
+      "2ae19629-233d-13a3-e055-000000000001",
+      "2ae19629-239c-13a3-e055-000000000001",
+      "2ae19629-2302-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "KYLEMORE",
+      "HINDS",
+      "LAURENCETOWN",
+      "KELLYSGROVE",
+      "LISMANNY",
+      "CLONTUSKERT",
+      "CLONFERT",
+      "TIRANASCRAGH",
+      "ABBEYGORMACAN",
+      "SHANNONBRIDGE",
+      "CLONMACNOISE",
+      "EYRECOURT",
+      "KILLIMOR",
+      "KILQUAIN",
+      "KILTORMER",
+      "MOAT",
+      "DERREW"
+    ],
+    "orphan_pop": 5862,
+    "orphan_neighbours": {
+      "ROSCOMMON": [
+        "KYLEMORE",
+        "HINDS",
+        "HINDS",
+        "KELLYSGROVE",
+        "LISMANNY",
+        "LISMANNY",
+        "LISMANNY",
+        "CLONFERT",
+        "SHANNONBRIDGE",
+        "CLONMACNOISE",
+        "CLONMACNOISE",
+        "CLONMACNOISE",
+        "CLONMACNOISE"
+      ],
+      "ATHLONE EAST": [
+        "HINDS",
+        "HINDS"
+      ],
+      "BIRR": [
+        "HINDS",
+        "HINDS",
+        "CLONFERT",
+        "SHANNONBRIDGE",
+        "SHANNONBRIDGE",
+        "CLONMACNOISE",
+        "CLONMACNOISE"
+      ],
+      "BALLINASLOE": [
+        "KELLYSGROVE",
+        "KELLYSGROVE",
+        "KELLYSGROVE",
+        "KELLYSGROVE",
+        "CLONTUSKERT",
+        "CLONFERT",
+        "CLONFERT",
+        "TIRANASCRAGH",
+        "TIRANASCRAGH",
+        "ABBEYGORMACAN",
+        "ABBEYGORMACAN",
+        "ABBEYGORMACAN",
+        "ABBEYGORMACAN",
+        "SHANNONBRIDGE",
+        "EYRECOURT",
+        "KILLIMOR",
+        "KILQUAIN",
+        "KILQUAIN",
+        "KILTORMER",
+        "KILTORMER",
+        "MOAT",
+        "MOAT",
+        "MOAT",
+        "MOAT"
+      ],
+      "NENAGH WEST": [
+        "TIRANASCRAGH"
+      ]
+    }
+  },
+  {
+    "name": "CARRICKBEG",
+    "pop": 24336,
+    "orphan_guids": [
+      "2ae19629-1c6d-13a3-e055-000000000001",
+      "2ae19629-1c12-13a3-e055-000000000001",
+      "2ae19629-1c58-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "KILCOOLY",
+      "FARRANRORY",
+      "MODESHIL"
+    ],
+    "orphan_pop": 1149,
+    "orphan_neighbours": {
+      "KILKENNY": [
+        "KILCOOLY",
+        "FARRANRORY",
+        "FARRANRORY",
+        "MODESHIL"
+      ],
+      "THURLES": [
+        "KILCOOLY",
+        "KILCOOLY"
+      ],
+      "CARRICK-on-SUIR": [
+        "KILCOOLY",
+        "FARRANRORY",
+        "FARRANRORY",
+        "FARRANRORY",
+        "MODESHIL",
+        "MODESHIL",
+        "MODESHIL"
+      ],
+      "KILCULLIHEEN": [
+        "MODESHIL"
+      ]
+    }
+  },
+  {
+    "name": "BALLYBEG NORTH",
+    "pop": 27896,
+    "orphan_guids": [
+      "2ae19629-1b4b-13a3-e055-000000000001",
+      "2ae19629-1b6c-13a3-e055-000000000001",
+      "2ae19629-1bb7-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "St. MARY'S",
+      "GRAIGNAGOWER",
+      "KILRONAN"
+    ],
+    "orphan_pop": 1516,
+    "orphan_neighbours": {
+      "CLONMEL WEST": [
+        "St. MARY'S",
+        "St. MARY'S",
+        "St. MARY'S",
+        "GRAIGNAGOWER"
+      ],
+      "CARRICKBEG": [
+        "St. MARY'S",
+        "St. MARY'S",
+        "St. MARY'S",
+        "GRAIGNAGOWER",
+        "GRAIGNAGOWER",
+        "KILRONAN",
+        "KILRONAN"
+      ],
+      "DUNGARVAN No. 1": [
+        "GRAIGNAGOWER",
+        "GRAIGNAGOWER"
+      ]
+    }
+  },
+  {
+    "name": "TRAMORE",
+    "pop": 36243,
+    "orphan_guids": [
+      "2ae19629-1b2d-13a3-e055-000000000001",
+      "2ae19629-1ba5-13a3-e055-000000000001",
+      "2ae19629-1b6f-13a3-e055-000000000001",
+      "2ae19629-1b7b-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "DRUMCANNON",
+      "KILBARRY",
+      "TRAMORE",
+      "KILBARRY"
+    ],
+    "orphan_pop": 13371,
+    "orphan_neighbours": {
+      "BALLYTRUCKLE": [
+        "DRUMCANNON",
+        "DRUMCANNON",
+        "KILBARRY",
+        "KILBARRY",
+        "KILBARRY",
+        "KILBARRY",
+        "KILBARRY"
+      ],
+      "BALLYBEG NORTH": [
+        "KILBARRY",
+        "KILBARRY",
+        "TRAMORE",
+        "TRAMORE",
+        "TRAMORE"
+      ]
+    }
+  },
+  {
+    "name": "KINNEGAD",
+    "pop": 25983,
+    "orphan_guids": [
+      "2ae19629-1b5a-13a3-e055-000000000001",
+      "2ae19629-1b03-13a3-e055-000000000001",
+      "2ae19629-1b45-13a3-e055-000000000001",
+      "2ae19629-1b1d-13a3-e055-000000000001",
+      "2ae19629-1b01-13a3-e055-000000000001",
+      "2ae19629-1b59-13a3-e055-000000000001",
+      "2ae19629-1bc1-13a3-e055-000000000001"
+    ],
+    "orphan_names": [
+      "RAHUGH",
+      "KILBEGGAN",
+      "NEWTOWN",
+      "LAUREE",
+      "BALLYKILMORE",
+      "CLONFAD",
+      "ARDNAGLEW"
+    ],
+    "orphan_pop": 4502,
+    "orphan_neighbours": {
+      "INNFIELD": [
+        "RAHUGH",
+        "BALLYKILMORE",
+        "BALLYKILMORE",
+        "CLONFAD"
+      ],
+      "PORTARLINGTON SOUTH": [
+        "RAHUGH"
+      ],
+      "BIRR": [
+        "RAHUGH",
+        "ARDNAGLEW"
+      ],
+      "MULLINGAR": [
+        "KILBEGGAN",
+        "KILBEGGAN",
+        "NEWTOWN",
+        "LAUREE",
+        "LAUREE",
+        "CLONFAD",
+        "CLONFAD",
+        "CLONFAD",
+        "ARDNAGLEW"
+      ],
+      "TULLAMORE": [
+        "LAUREE",
+        "LAUREE",
+        "LAUREE",
+        "LAUREE",
+        "ARDNAGLEW"
+      ]
+    }
+  }
+]

@@ -1,0 +1,262 @@
+[
+  {
+    "candidate": "Michael Healy-Rae",
+    "party": "IND",
+    "dail": "Kerry",
+    "first_pref": 18596,
+    "valid_poll": 78495,
+    "pct": 23.7,
+    "home_lea": "Killarney",
+    "fptp_floor": 36.0
+  },
+  {
+    "candidate": "Danny Healy-Rae",
+    "party": "IND",
+    "dail": "Kerry",
+    "first_pref": 8603,
+    "valid_poll": 78495,
+    "pct": 11.0,
+    "home_lea": "Castleisland",
+    "fptp_floor": 16.0
+  },
+  {
+    "candidate": "Michael Lowry",
+    "party": "IND",
+    "dail": "Tipperary North",
+    "first_pref": 12538,
+    "valid_poll": 45766,
+    "pct": 27.4,
+    "home_lea": "Thurles",
+    "fptp_floor": 41.0
+  },
+  {
+    "candidate": "Jim Ryan",
+    "party": "IND",
+    "dail": "Tipperary North",
+    "first_pref": 3745,
+    "valid_poll": 45766,
+    "pct": 8.2,
+    "home_lea": "Newport",
+    "fptp_floor": 12.0
+  },
+  {
+    "candidate": "Alan Kelly",
+    "party": "LAB",
+    "dail": "Tipperary North",
+    "first_pref": 7072,
+    "valid_poll": 45766,
+    "pct": 15.5,
+    "home_lea": "Nenagh",
+    "fptp_floor": 23.0
+  },
+  {
+    "candidate": "Mattie McGrath",
+    "party": "IND",
+    "dail": "Tipperary South",
+    "first_pref": 10014,
+    "valid_poll": 41079,
+    "pct": 24.4,
+    "home_lea": "Cahir",
+    "fptp_floor": 37.0
+  },
+  {
+    "candidate": "Seamus Healy",
+    "party": "IND",
+    "dail": "Tipperary South",
+    "first_pref": 4795,
+    "valid_poll": 41079,
+    "pct": 11.7,
+    "home_lea": "Clonmel",
+    "fptp_floor": 18.0
+  },
+  {
+    "candidate": "John O'Heney",
+    "party": "IND",
+    "dail": "Tipperary South",
+    "first_pref": 3692,
+    "valid_poll": 41079,
+    "pct": 9.0,
+    "home_lea": "Cashel-Tipperary",
+    "fptp_floor": 14.0
+  },
+  {
+    "candidate": "Verona Murphy",
+    "party": "IND",
+    "dail": "Wexford",
+    "first_pref": 11340,
+    "valid_poll": 52508,
+    "pct": 21.6,
+    "home_lea": "New Ross",
+    "fptp_floor": 32.0
+  },
+  {
+    "candidate": "George Lawlor",
+    "party": "LAB",
+    "dail": "Wexford",
+    "first_pref": 7228,
+    "valid_poll": 52508,
+    "pct": 13.8,
+    "home_lea": "Wexford",
+    "fptp_floor": 21.0
+  },
+  {
+    "candidate": "Brian Stanley",
+    "party": "IND",
+    "dail": "Laois",
+    "first_pref": 12938,
+    "valid_poll": 38276,
+    "pct": 33.8,
+    "home_lea": "Portlaoise",
+    "fptp_floor": 51.0
+  },
+  {
+    "candidate": "Carol Nolan",
+    "party": "IND",
+    "dail": "Offaly",
+    "first_pref": 11789,
+    "valid_poll": 37385,
+    "pct": 31.5,
+    "home_lea": "Tullamore",
+    "fptp_floor": 47.0
+  },
+  {
+    "candidate": "Sean Canney",
+    "party": "IND",
+    "dail": "Galway East",
+    "first_pref": 11000,
+    "valid_poll": 54214,
+    "pct": 20.3,
+    "home_lea": "Ballinasloe",
+    "fptp_floor": 30.0
+  },
+  {
+    "candidate": "Catherine Connolly",
+    "party": "IND",
+    "dail": "Galway West",
+    "first_pref": 5700,
+    "valid_poll": 60277,
+    "pct": 9.5,
+    "home_lea": "Galway City West",
+    "fptp_floor": 14.0
+  },
+  {
+    "candidate": "Noel Grealish",
+    "party": "IND",
+    "dail": "Galway West",
+    "first_pref": 3973,
+    "valid_poll": 60277,
+    "pct": 6.6,
+    "home_lea": "Galway City East",
+    "fptp_floor": 10.0
+  },
+  {
+    "candidate": "Kevin Boxer Moran",
+    "party": "IND",
+    "dail": "Longford-Westmeath",
+    "first_pref": 5533,
+    "valid_poll": 61884,
+    "pct": 8.9,
+    "home_lea": "Athlone",
+    "fptp_floor": 13.0
+  },
+  {
+    "candidate": "Michael Fitzmaurice",
+    "party": "II",
+    "dail": "Roscommon-Galway",
+    "first_pref": 12002,
+    "valid_poll": 41128,
+    "pct": 29.2,
+    "home_lea": "Roscommon",
+    "fptp_floor": 44.0
+  },
+  {
+    "candidate": "Richard O'Donoghue",
+    "party": "II",
+    "dail": "Limerick County",
+    "first_pref": 10540,
+    "valid_poll": 45536,
+    "pct": 23.1,
+    "home_lea": "Cappamore-Kilmallock",
+    "fptp_floor": 35.0
+  },
+  {
+    "candidate": "Michael Collins",
+    "party": "II",
+    "dail": "Cork South-West",
+    "first_pref": 11002,
+    "valid_poll": 47294,
+    "pct": 23.3,
+    "home_lea": "Bantry-West Cork",
+    "fptp_floor": 35.0
+  },
+  {
+    "candidate": "Marian Harkin",
+    "party": "II",
+    "dail": "Sligo-Leitrim",
+    "first_pref": 6048,
+    "valid_poll": 56900,
+    "pct": 10.6,
+    "home_lea": "Sligo-Strandhill",
+    "fptp_floor": 16.0
+  },
+  {
+    "candidate": "Peadar Toib\u00edn",
+    "party": "AONTU",
+    "dail": "Meath West",
+    "first_pref": 7563,
+    "valid_poll": 37705,
+    "pct": 20.1,
+    "home_lea": "Navan",
+    "fptp_floor": 30.0
+  },
+  {
+    "candidate": "Willie O'Dea",
+    "party": "FF",
+    "dail": "Limerick City",
+    "first_pref": 11045,
+    "valid_poll": 42174,
+    "pct": 26.2,
+    "home_lea": "Limerick City East",
+    "fptp_floor": 39.0
+  },
+  {
+    "candidate": "Miche\u00e1l Martin",
+    "party": "FF",
+    "dail": "Cork South-Central",
+    "first_pref": 23046,
+    "valid_poll": 62704,
+    "pct": 36.8,
+    "home_lea": "Cork City South East",
+    "fptp_floor": 55.0
+  },
+  {
+    "candidate": "Simon Harris",
+    "party": "FG",
+    "dail": "Wicklow",
+    "first_pref": 16869,
+    "valid_poll": 57071,
+    "pct": 29.6,
+    "home_lea": "Greystones",
+    "fptp_floor": 44.0
+  },
+  {
+    "candidate": "Brendan Howlin",
+    "party": "LAB",
+    "dail": "Wexford",
+    "first_pref": 7228,
+    "valid_poll": 52508,
+    "pct": 13.8,
+    "home_lea": "Wexford",
+    "fptp_floor": 21.0
+  },
+  {
+    "candidate": "Ged Nash",
+    "party": "LAB",
+    "dail": "Louth",
+    "first_pref": 7594,
+    "valid_poll": 63735,
+    "pct": 11.9,
+    "home_lea": "Drogheda Urban",
+    "fptp_floor": 18.0
+  }
+]
